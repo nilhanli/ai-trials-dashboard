@@ -27,14 +27,14 @@ STATUS_LABEL = {
 }
 
 st.set_page_config(page_title="AI Interventional Clinical Trials", layout="wide")
-st.markdown("""
+st.html("""
 <style>
 .block-container {max-width: 1320px; padding-top: 2.2rem; padding-bottom: 2rem;}
 h1 {font-weight: 700; letter-spacing: -0.02em; margin-bottom: 0 !important;}
-.subtitle {color: #6b7280; font-size: 1.02rem; margin: 0.2rem 0 1.2rem 0;}
+p.subtitle {color: #6b7280; font-size: 1.02rem; margin: 0.2rem 0 1.2rem 0;}
 .subtitle b {color: #1f2937; font-weight: 600;}
-[data-testid="stMarkdownContainer"] p.card-title {font-weight: 600; font-size: 1.02rem; margin: 0.1rem 0 0 0.1rem;}
-[data-testid="stMarkdownContainer"] p.card-note {color: #6b7280; font-size: 0.84rem; margin: -0.4rem 0 0 0.1rem;}
+p.card-title {font-weight: 600; font-size: 1.02rem; margin: 0.1rem 0 0 0.1rem;}
+p.card-note {color: #6b7280; font-size: 0.84rem; margin: -0.6rem 0 0 0.1rem;}
 .stTabs [data-baseweb="tab-list"] {gap: 1.5rem;}
 [data-testid="stTab"] p {font-size: 1.1rem !important; font-weight: 600;}
 [data-testid="stTab"] {padding: 0.5rem 0.2rem;}
@@ -43,7 +43,7 @@ h1 {font-weight: 700; letter-spacing: -0.02em; margin-bottom: 0 !important;}
          margin-top: 1.5rem; padding-top: 0.9rem; line-height: 1.6;}
 .footer a {color: #257de0; text-decoration: none;}
 </style>
-""", unsafe_allow_html=True)
+""")
 
 
 @st.cache_data(ttl=3600)
@@ -97,9 +97,9 @@ def hbar(counts, height=340):
 
 def card(title, note=None):
     box = st.container(border=True)
-    box.markdown(f'<p class="card-title">{title}</p>', unsafe_allow_html=True)
+    box.html(f'<p class="card-title">{title}</p>')
     if note:
-        box.markdown(f'<p class="card-note">{note}</p>', unsafe_allow_html=True)
+        box.html(f'<p class="card-note">{note}</p>')
     return box
 
 
@@ -107,10 +107,9 @@ df = load()
 last_update = pd.to_datetime(df.updated_at.iloc[0]).strftime("%B %d, %Y")
 
 st.title("AI Use in Interventional Clinical Trials")
-st.markdown(
+st.html(
     f'<p class="subtitle">Interventional trials on ClinicalTrials.gov starting in 2022 or later that use '
-    f'artificial intelligence · Updated weekly · <b>Last update: {last_update}</b></p>',
-    unsafe_allow_html=True,
+    f'artificial intelligence · Updated weekly · <b>Last update: {last_update}</b></p>'
 )
 
 # ---------------- filters ----------------
@@ -239,11 +238,11 @@ with explore:
 
 # ---------------- footer ----------------
 paper = f'<a href="{PAPER_URL}" target="_blank">{PAPER_CITATION}</a>' if PAPER_URL else PAPER_CITATION
-st.markdown(f"""
+st.html(f"""
 <div class="footer">
 Data: ClinicalTrials.gov, searched weekly. Trials in the original study (search date December 17, 2025) carry
 the reviewers' annotations; trials registered after that date are annotated by a large language model
 (Claude Haiku 5.5) using the same annotation codebook.<br>
 Original study: {paper} · <a href="{REPO_URL}" target="_blank">Source code and data</a>
 </div>
-""", unsafe_allow_html=True)
+""")
