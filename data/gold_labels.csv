@@ -1,0 +1,1213 @@
+nct_id,purpose,modality,condition,gen_ai,ai_agent,ai_used,annotator,start_year,split,text_changed,in_evaluation
+NCT06124586,Screening and Predictive Modeling,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT05912270,Screening and Predictive Modeling,Structured Clinical Data,Neurological and Mental Health,no,,yes,Irem,2023,dev,False,True
+NCT07277829,Healthcare Professional Training and Education,Multimodal,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2025,test,False,True
+NCT06398431,Screening and Predictive Modeling,Physiological Signals & Sensor Data,"General Medicine, Healthcare Education & Support",no,,yes,Irem,2023,test,False,True
+NCT06728059,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT07032246,Image-Based Computer-Guided Analysis,Visual,Neurological and Mental Health,no,,yes,Irem,2025,test,False,True
+NCT06094322,Image-Based Computer-Guided Analysis,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Irem,2022,test,False,True
+NCT06434220,Screening and Predictive Modeling,Structured Clinical Data,"General Medicine, Healthcare Education & Support",no,,yes,Irem,2026,test,False,True
+NCT05789875,Image-Based Computer-Guided Analysis,Visual,Infectious Disease,no,,yes,Irem,2023,dev,False,True
+NCT07212699,Screening and Predictive Modeling,Multimodal,Musculoskeletal Health,no,,yes,Irem,2025,test,True,False
+NCT06853301,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Infectious Disease,no,,yes,Irem,2025,test,False,True
+NCT05941234,Screening and Predictive Modeling,Multimodal,Cancer,no,,yes,Irem,2024,dev,False,True
+NCT05515198,Intervention Planning and Optimization,Text,"Women's, Reproductive, and Maternal Health",no,,yes,Irem,2022,test,False,True
+NCT07032311,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,True,False
+NCT06395636,Image-Based Computer-Guided Analysis,Physiological Signals & Sensor Data,Gastrointestinal and Hepatic Disorders,no,,yes,Irem,2025,test,False,True
+NCT05933694,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Respiratory Conditions,no,,yes,Irem,2023,test,False,True
+NCT06733077,Healthcare Professional Training and Education,Physiological Signals & Sensor Data,Ophthalmology and Sensory Health,no,,yes,Irem,2024,test,False,True
+NCT06772337,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT07248345,Intervention Planning and Optimization,Behavioral & Interaction Data,Neurological and Mental Health,no,,yes,Irem,2026,test,False,True
+NCT06945692,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Irem,2025,test,False,True
+NCT07225192,Image-Based Computer-Guided Analysis,Text,Neurological and Mental Health,yes,,yes,Irem,2025,test,False,True
+NCT07237919,Screening and Predictive Modeling,Structured Clinical Data,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2025,test,False,True
+NCT07087119,Image-Based Computer-Guided Analysis,Text,Neurological and Mental Health,no,,yes,Irem,2025,test,False,True
+NCT06983431,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT06632886,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Irem,2024,test,False,True
+NCT05903573,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Irem,2023,test,False,True
+NCT06517082,Image-Based Computer-Guided Analysis,Audio/Speech,"General Medicine, Healthcare Education & Support",no,,yes,Irem,2024,dev,False,True
+NCT06791096,Image-Based Computer-Guided Analysis,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT06443983,Screening and Predictive Modeling,Multimodal,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2024,test,False,True
+NCT07199322,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Irem,2025,test,False,True
+NCT06992180,Healthcare Professional Training and Education,Text,Neurological and Mental Health,yes,,yes,Irem,2025,test,False,True
+NCT06443073,Screening and Predictive Modeling,Audio/Speech,Neurological and Mental Health,no,,yes,Irem,2024,test,False,True
+NCT05373095,Image-Based Computer-Guided Analysis,Structured Clinical Data,Infectious Disease,no,,yes,Irem,2023,test,False,True
+NCT07200570,"Patient Education, Self-Management, and Remote Care",Text,Infectious Disease,yes,,yes,Irem,2025,test,False,True
+NCT07124624,Screening and Predictive Modeling,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT06843499,Healthcare Professional Training and Education,Visual,Ophthalmology and Sensory Health,no,,yes,Irem,2025,test,False,True
+NCT06862414,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Irem,2025,test,False,True
+NCT06629207,Image-Based Computer-Guided Analysis,Visual,Neurological and Mental Health,no,,yes,Irem,2024,test,False,True
+NCT06763952,Screening and Predictive Modeling,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2026,test,True,False
+NCT06266026,Healthcare Professional Training and Education,Multimodal,Cancer,no,,yes,Irem,2023,test,False,True
+NCT07097909,Screening and Predictive Modeling,Text,Ophthalmology and Sensory Health,yes,no,yes,Irem,2025,test,False,True
+NCT06859216,Image-Based Computer-Guided Analysis,Text,Ophthalmology and Sensory Health,yes,,yes,Irem,2025,test,False,True
+NCT05829447,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Irem,2023,dev,False,True
+NCT07166692,Screening and Predictive Modeling,Text,Musculoskeletal Health,yes,,yes,Irem,2025,test,False,True
+NCT07138599,Screening and Predictive Modeling,Unclear,"General Medicine, Healthcare Education & Support",no,,yes,Irem,2024,test,False,True
+NCT05486390,Image-Based Computer-Guided Analysis,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Irem,2023,test,False,True
+NCT06329427,Screening and Predictive Modeling,Audio/Speech,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2023,test,False,True
+NCT07280559,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Irem,2025,test,False,True
+NCT06642519,Healthcare Professional Training and Education,Multimodal,Neurological and Mental Health,no,,yes,Irem,2025,test,False,True
+NCT06514937,Screening and Predictive Modeling,Visual,Neurological and Mental Health,no,,yes,Irem,2024,dev,False,True
+NCT06235112,Screening and Predictive Modeling,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT04993781,Screening and Predictive Modeling,Structured Clinical Data,"General Medicine, Healthcare Education & Support",no,,yes,Irem,2023,test,False,True
+NCT06567301,Intervention Planning and Optimization,Visual,Musculoskeletal Health,no,,yes,Irem,2023,test,False,True
+NCT06810219,Intervention Planning and Optimization,Multimodal,Neurological and Mental Health,yes,,yes,Irem,2025,test,False,True
+NCT05715970,Image-Based Computer-Guided Analysis,Structured Clinical Data,Gastrointestinal and Hepatic Disorders,no,,yes,Irem,2023,test,False,True
+NCT07010991,Screening and Predictive Modeling,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2025,test,False,True
+NCT06621225,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Irem,2022,dev,False,True
+NCT05523713,Screening and Predictive Modeling,Multimodal,Gastrointestinal and Hepatic Disorders,no,,yes,Irem,2022,test,False,True
+NCT05884697,Screening and Predictive Modeling,Text,Infectious Disease,yes,,yes,Irem,2023,dev,False,True
+NCT06792890,Screening and Predictive Modeling,Multimodal,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2024,test,False,True
+NCT05438576,Screening and Predictive Modeling,Physiological Signals & Sensor Data,"Women's, Reproductive, and Maternal Health",no,,yes,Irem,2022,test,False,True
+NCT06837974,Healthcare Professional Training and Education,Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Irem,2025,test,False,True
+NCT05874596,Screening and Predictive Modeling,Structured Clinical Data,Neurological and Mental Health,no,,yes,Irem,2024,test,False,True
+NCT06334796,Screening and Predictive Modeling,Text,Neurological and Mental Health,yes,,yes,Irem,2023,test,False,True
+NCT06661590,Healthcare Professional Training and Education,Text,Cancer,yes,,yes,Irem,2024,test,False,True
+NCT07147023,Clinical Workflow and Operations Support,Text,Cancer,yes,,yes,Irem,2025,dev,False,True
+NCT05377268,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2023,test,False,True
+NCT04523649,Image-Based Computer-Guided Analysis,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2022,test,False,True
+NCT06662708,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Irem,2024,test,False,True
+NCT06725225,Intervention Planning and Optimization,Structured Clinical Data,Cancer,no,,yes,Irem,2025,test,False,True
+NCT06880315,Screening and Predictive Modeling,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2025,test,False,True
+NCT06888089,Healthcare Professional Training and Education,Multimodal,Cancer,no,,yes,Irem,2023,test,False,True
+NCT06650098,Screening and Predictive Modeling,Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT06817915,Image-Based Computer-Guided Analysis,Visual,Ophthalmology and Sensory Health,yes,,yes,Irem,2025,dev,False,True
+NCT07108452,Screening and Predictive Modeling,Structured Clinical Data,Human Behavior,no,,yes,Irem,2025,test,False,True
+NCT07278739,Screening and Predictive Modeling,Unclear,Cancer,no,,yes,Irem,2026,test,False,True
+NCT06695273,Screening and Predictive Modeling,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT07214831,Screening and Predictive Modeling,Text,Neurological and Mental Health,yes,,yes,Irem,2027,test,False,True
+NCT06508294,Healthcare Professional Training and Education,Multimodal,Musculoskeletal Health,no,,yes,Irem,2024,test,False,True
+NCT07217366,Intervention Planning and Optimization,Audio/Speech,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT07232667,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Irem,2025,test,True,False
+NCT06320847,Image-Based Computer-Guided Analysis,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT06470399,Screening and Predictive Modeling,Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2023,test,False,True
+NCT06681467,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Respiratory Conditions,no,,yes,Irem,2024,test,False,True
+NCT06251700,Image-Based Computer-Guided Analysis,Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Irem,2024,test,False,True
+NCT06817564,Healthcare Professional Training and Education,Structured Clinical Data,Neurological and Mental Health,no,,yes,Irem,2025,dev,True,False
+NCT07285434,Image-Based Computer-Guided Analysis,Multimodal,Cancer,no,,yes,Irem,2026,test,False,True
+NCT07208864,Image-Based Computer-Guided Analysis,Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Irem,2025,dev,True,False
+NCT07061821,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT07079306,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,yes,,yes,Irem,2025,test,False,True
+NCT06686056,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT07121920,Screening and Predictive Modeling,Multimodal,Gastrointestinal and Hepatic Disorders,no,,yes,Irem,2025,test,False,True
+NCT06886529,Screening and Predictive Modeling,Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT06458062,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Irem,2024,test,False,True
+NCT07225283,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Irem,2026,test,False,True
+NCT06363331,Screening and Predictive Modeling,Structured Clinical Data,Neurological and Mental Health,no,,yes,Irem,2022,test,False,True
+NCT06892353,Intervention Planning and Optimization,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT07143006,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Irem,2025,test,False,True
+NCT05875038,"Patient Education, Self-Management, and Remote Care",Visual,Neurological and Mental Health,no,,yes,Irem,2023,test,False,True
+NCT06780358,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Irem,2024,test,False,True
+NCT07069647,Screening and Predictive Modeling,Multimodal,Ophthalmology and Sensory Health,no,,yes,Irem,2025,test,False,True
+NCT06182332,Healthcare Professional Training and Education,Structured Clinical Data,Cancer,no,,yes,Irem,2023,test,False,True
+NCT06410547,"Patient Education, Self-Management, and Remote Care",Text,Respiratory Conditions,yes,,yes,Irem,2024,dev,False,True
+NCT04017351,Healthcare Professional Training and Education,Text,"General Medicine, Healthcare Education & Support",no,,yes,Irem,2026,test,False,True
+NCT07165730,Screening and Predictive Modeling,Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT05846776,Screening and Predictive Modeling,Structured Clinical Data,"General Medicine, Healthcare Education & Support",no,,yes,Irem,2022,dev,False,True
+NCT06028139,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Irem,2023,test,False,True
+NCT06543862,Screening and Predictive Modeling,Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Irem,2024,test,False,True
+NCT06806969,Screening and Predictive Modeling,Structured Clinical Data,Musculoskeletal Health,no,,yes,Irem,2025,dev,False,True
+NCT06754137,Screening and Predictive Modeling,Visual,Musculoskeletal Health,no,,yes,Irem,2025,test,True,False
+NCT06932172,Healthcare Professional Training and Education,Visual,Cancer,no,,yes,Irem,2025,test,False,True
+NCT06059872,Image-Based Computer-Guided Analysis,Structured Clinical Data,Neurological and Mental Health,no,,yes,Irem,2024,dev,False,True
+NCT06546592,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Irem,2025,test,False,True
+NCT06610630,Healthcare Professional Training and Education,Visual,Cancer,no,,yes,Irem,2024,test,False,True
+NCT07250516,Image-Based Computer-Guided Analysis,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2025,test,False,True
+NCT07205263,Image-Based Computer-Guided Analysis,Structured Clinical Data,Neurological and Mental Health,no,,yes,Irem,2025,test,True,False
+NCT06614530,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Irem,2024,test,False,True
+NCT05500248,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Irem,2022,dev,False,True
+NCT06897033,Image-Based Computer-Guided Analysis,Text,"General Medicine, Healthcare Education & Support",no,,yes,Irem,2025,test,False,True
+NCT06453733,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Irem,2024,test,False,True
+NCT06855238,Screening and Predictive Modeling,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT07171944,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Irem,2025,dev,False,True
+NCT06717373,Screening and Predictive Modeling,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,dev,False,True
+NCT06025201,Image-Based Computer-Guided Analysis,Physiological Signals & Sensor Data,Musculoskeletal Health,no,,yes,Irem,2023,dev,False,True
+NCT06982001,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,dev,False,True
+NCT06658600,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT06943911,Intervention Planning and Optimization,Multimodal,Cancer,no,,yes,Irem,2025,test,False,True
+NCT06138977,Intervention Planning and Optimization,Physiological Signals & Sensor Data,Musculoskeletal Health,no,,yes,Irem,2023,dev,False,True
+NCT06993012,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Irem,2025,test,False,True
+NCT04769466,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Irem,2022,test,False,True
+NCT06831331,Screening and Predictive Modeling,Structured Clinical Data,Rheumatological and Autoimmune Disorders,no,,yes,Irem,2025,test,True,False
+NCT07041073,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Irem,2025,test,False,True
+NCT06830005,Image-Based Computer-Guided Analysis,Visual,Musculoskeletal Health,no,,yes,Irem,2025,test,False,True
+NCT05282056,Healthcare Professional Training and Education,Visual,Infectious Disease,no,,yes,Irem,2022,test,False,True
+NCT06731569,Screening and Predictive Modeling,Multimodal,Dental and Oral Health,no,,yes,Irem,2022,test,False,True
+NCT06573476,Screening and Predictive Modeling,Text,Neurological and Mental Health,no,,yes,Irem,2025,dev,False,True
+NCT06605976,Healthcare Professional Training and Education,Multimodal,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2024,dev,False,True
+NCT06842043,Screening and Predictive Modeling,Visual,Respiratory Conditions,no,,yes,Irem,2025,test,False,True
+NCT05754229,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Irem,2022,test,False,True
+NCT06514573,Intervention Planning and Optimization,Structured Clinical Data,Gastrointestinal and Hepatic Disorders,no,,yes,Irem,2025,test,False,True
+NCT07259447,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Irem,2024,test,False,True
+NCT07208734,Healthcare Professional Training and Education,Multimodal,Neurological and Mental Health,no,,yes,Irem,2024,test,False,True
+NCT06301009,Screening and Predictive Modeling,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT06273644,Image-Based Computer-Guided Analysis,Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT07167381,Healthcare Professional Training and Education,Structured Clinical Data,Cancer,no,,yes,Irem,2025,dev,False,True
+NCT07111845,Image-Based Computer-Guided Analysis,Multimodal,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2025,test,False,True
+NCT07138495,Intervention Planning and Optimization,Structured Clinical Data,Neurological and Mental Health,no,,yes,Irem,2025,test,False,True
+NCT07100340,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT06705751,Image-Based Computer-Guided Analysis,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT05858541,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Irem,2023,test,False,True
+NCT06263855,Image-Based Computer-Guided Analysis,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2026,test,False,True
+NCT07183111,Screening and Predictive Modeling,Multimodal,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2025,test,False,True
+NCT06746350,Image-Based Computer-Guided Analysis,Multimodal,"General Medicine, Healthcare Education & Support",no,,yes,Irem,2024,test,True,False
+NCT06831617,Screening and Predictive Modeling,Visual,Respiratory Conditions,no,,yes,Irem,2025,dev,False,True
+NCT06714097,Screening and Predictive Modeling,Structured Clinical Data,Neurological and Mental Health,no,,yes,Irem,2026,test,False,True
+NCT07009964,Image-Based Computer-Guided Analysis,Text,Neurological and Mental Health,no,,yes,Irem,2025,test,False,True
+NCT07120802,Image-Based Computer-Guided Analysis,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT06856694,Intervention Planning and Optimization,Multimodal,Cancer,no,,yes,Irem,2025,test,False,True
+NCT06127641,Screening and Predictive Modeling,Structured Clinical Data,Respiratory Conditions,no,,yes,Irem,2023,test,False,True
+NCT05308095,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2022,test,False,True
+NCT07074405,Screening and Predictive Modeling,Structured Clinical Data,Cancer,no,,yes,Irem,2024,test,False,True
+NCT07286539,Image-Based Computer-Guided Analysis,Multimodal,Cancer,no,,yes,Irem,2026,test,False,True
+NCT07209592,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Irem,2025,test,True,False
+NCT05860777,Screening and Predictive Modeling,Structured Clinical Data,"General Medicine, Healthcare Education & Support",no,,yes,Irem,2023,test,False,True
+NCT06618339,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT07058285,Image-Based Computer-Guided Analysis,Physiological Signals & Sensor Data,Musculoskeletal Health,no,,yes,Irem,2024,test,False,True
+NCT05967260,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2023,test,False,True
+NCT06118840,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT06098950,Screening and Predictive Modeling,Visual,Respiratory Conditions,no,,yes,Irem,2022,test,False,True
+NCT07280650,Image-Based Computer-Guided Analysis,Text,Neurological and Mental Health,no,,yes,Irem,2026,test,True,False
+NCT05238389,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Irem,2022,test,False,True
+NCT06893068,Image-Based Computer-Guided Analysis,Multimodal,"General Medicine, Healthcare Education & Support",no,,yes,Irem,2025,test,False,True
+NCT07157943,"Patient Education, Self-Management, and Remote Care",Multimodal,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2025,test,False,True
+NCT05955625,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,yes,,yes,Irem,2023,test,False,True
+NCT06026852,Image-Based Computer-Guided Analysis,Structured Clinical Data,Infectious Disease,no,,yes,Irem,2024,dev,False,True
+NCT05573308,Screening and Predictive Modeling,Visual,Dental and Oral Health,no,,yes,Irem,2022,dev,False,True
+NCT07136168,Screening and Predictive Modeling,Structured Clinical Data,Musculoskeletal Health,no,,yes,Irem,2025,test,False,True
+NCT06292221,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Irem,2024,test,False,True
+NCT06644014,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT06999499,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Irem,2026,test,False,True
+NCT06469658,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,dev,False,True
+NCT07221864,Screening and Predictive Modeling,Visual,Neurological and Mental Health,no,,yes,Irem,2025,dev,False,True
+NCT06450938,Image-Based Computer-Guided Analysis,Visual,Dental and Oral Health,no,,yes,Irem,2024,test,False,True
+NCT05740137,Healthcare Professional Training and Education,Visual,Cancer,no,,yes,Irem,2022,test,False,True
+NCT06593262,Image-Based Computer-Guided Analysis,Text,Neurological and Mental Health,no,,yes,Irem,2024,test,False,True
+NCT06330103,Screening and Predictive Modeling,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2023,test,False,True
+NCT07092371,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Irem,2025,dev,False,True
+NCT05592600,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Irem,2023,test,False,True
+NCT05903898,Screening and Predictive Modeling,Visual,Neurological and Mental Health,no,,yes,Irem,2023,dev,False,True
+NCT07223736,Screening and Predictive Modeling,Text,"Women's, Reproductive, and Maternal Health",yes,,yes,Irem,2025,dev,False,True
+NCT06847932,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT06281392,Screening and Predictive Modeling,Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Irem,2023,test,False,True
+NCT05536739,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Irem,2025,test,True,False
+NCT06721065,Screening and Predictive Modeling,Multimodal,Cancer,no,,yes,Irem,2024,test,False,True
+NCT06441149,Screening and Predictive Modeling,Visual,Neurological and Mental Health,no,,yes,Irem,2024,test,False,True
+NCT07236385,Image-Based Computer-Guided Analysis,Visual,Musculoskeletal Health,no,,yes,Irem,2025,test,False,True
+NCT06887582,Intervention Planning and Optimization,Visual,Infectious Disease,no,,yes,Irem,2025,test,False,True
+NCT07159438,Screening and Predictive Modeling,Multimodal,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2026,test,False,True
+NCT06575660,Image-Based Computer-Guided Analysis,Multimodal,Gastrointestinal and Hepatic Disorders,yes,,yes,Irem,2024,test,False,True
+NCT05581290,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Irem,2022,test,False,True
+NCT06106191,Screening and Predictive Modeling,Multimodal,Musculoskeletal Health,no,,yes,Irem,2024,test,False,True
+NCT06484374,Image-Based Computer-Guided Analysis,Visual,Neurological and Mental Health,no,,yes,Irem,2025,test,True,False
+NCT06470425,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Irem,2024,test,False,True
+NCT06014996,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2023,test,False,True
+NCT06792110,Screening and Predictive Modeling,Audio/Speech,Ophthalmology and Sensory Health,no,,yes,Irem,2025,test,False,True
+NCT06758297,Image-Based Computer-Guided Analysis,Audio/Speech,Musculoskeletal Health,no,,yes,Irem,2024,test,False,True
+NCT06754020,Screening and Predictive Modeling,Visual,Rheumatological and Autoimmune Disorders,no,,yes,Irem,2023,test,False,True
+NCT07034170,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT05987774,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Irem,2023,test,True,False
+NCT05703724,Screening and Predictive Modeling,Visual,Ophthalmology and Sensory Health,no,,yes,Irem,2023,test,False,True
+NCT06456203,Healthcare Professional Training and Education,Visual,Cancer,no,,yes,Irem,2024,test,False,True
+NCT06969196,Image-Based Computer-Guided Analysis,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2025,test,False,True
+NCT07199660,Screening and Predictive Modeling,Text,Human Behavior,no,,yes,Irem,2025,test,False,True
+NCT06652568,Screening and Predictive Modeling,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2023,test,False,True
+NCT06135506,Screening and Predictive Modeling,Visual,Dental and Oral Health,no,,yes,Irem,2023,test,False,True
+NCT07099885,Image-Based Computer-Guided Analysis,Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT05857943,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2023,test,False,True
+NCT06811987,Screening and Predictive Modeling,Structured Clinical Data,"General Medicine, Healthcare Education & Support",no,,yes,Irem,2025,dev,False,True
+NCT07031531,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,yes,,yes,Irem,2025,test,False,True
+NCT06632028,Image-Based Computer-Guided Analysis,Physiological Signals & Sensor Data,Musculoskeletal Health,no,,yes,Irem,2024,test,False,True
+NCT06387693,Healthcare Professional Training and Education,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT07038434,Healthcare Professional Training and Education,Multimodal,Cancer,no,,yes,Irem,2025,test,False,True
+NCT05173064,Screening and Predictive Modeling,Visual,Musculoskeletal Health,no,,yes,Irem,2025,test,True,False
+NCT06384950,Image-Based Computer-Guided Analysis,Text,Cancer,yes,,yes,Irem,2024,test,False,True
+NCT06421324,Healthcare Professional Training and Education,Multimodal,Cancer,no,,yes,Irem,2024,test,False,True
+NCT07110688,Image-Based Computer-Guided Analysis,Multimodal,Neurological and Mental Health,no,,yes,Irem,2024,test,False,True
+NCT06931782,Image-Based Computer-Guided Analysis,Text,Respiratory Conditions,yes,,yes,Irem,2025,test,False,True
+NCT07118761,Screening and Predictive Modeling,Structured Clinical Data,Musculoskeletal Health,no,,yes,Irem,2025,test,False,True
+NCT05949723,Healthcare Professional Training and Education,Physiological Signals & Sensor Data,Musculoskeletal Health,no,,yes,Irem,2023,test,False,True
+NCT06206187,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT05352399,Screening and Predictive Modeling,Text,Neurological and Mental Health,no,,yes,Irem,2023,test,False,True
+NCT05204316,Healthcare Professional Training and Education,Audio/Speech,Neurological and Mental Health,no,,yes,Irem,2022,test,False,True
+NCT06325163,Healthcare Professional Training and Education,Visual,Dental and Oral Health,no,,yes,Irem,2023,dev,False,True
+NCT06999447,Healthcare Professional Training and Education,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2025,test,False,True
+NCT05659225,Intervention Planning and Optimization,Physiological Signals & Sensor Data,Respiratory Conditions,no,,yes,Irem,2023,test,False,True
+NCT06400277,Image-Based Computer-Guided Analysis,Visual,Dental and Oral Health,no,,yes,Irem,2022,dev,False,True
+NCT05644730,Healthcare Professional Training and Education,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2022,dev,False,True
+NCT07079592,Image-Based Computer-Guided Analysis,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT06721351,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT06676930,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Irem,2024,test,False,True
+NCT05077722,Intervention Planning and Optimization,Physiological Signals & Sensor Data,Human Behavior,no,,yes,Irem,2022,dev,False,True
+NCT06881875,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Irem,2025,dev,False,True
+NCT06942130,Healthcare Professional Training and Education,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Irem,2024,test,False,True
+NCT07061730,Image-Based Computer-Guided Analysis,Audio/Speech,Speech and Communication,no,,yes,Irem,2025,test,False,True
+NCT06083519,Healthcare Professional Training and Education,Audio/Speech,Ophthalmology and Sensory Health,no,,yes,Irem,2024,test,False,True
+NCT06061328,Screening and Predictive Modeling,Structured Clinical Data,Cancer,no,,yes,Irem,2024,test,False,True
+NCT05989152,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT06477809,Intervention Planning and Optimization,Multimodal,Ophthalmology and Sensory Health,no,,yes,Irem,2024,test,False,True
+NCT06645548,Screening and Predictive Modeling,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Irem,2029,test,False,True
+NCT06786793,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Irem,2024,test,False,True
+NCT05734664,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2022,test,False,True
+NCT06618144,Image-Based Computer-Guided Analysis,Text,"Women's, Reproductive, and Maternal Health",no,,yes,Irem,2024,test,False,True
+NCT07242287,Screening and Predictive Modeling,Text,Musculoskeletal Health,yes,,yes,Irem,2025,test,False,True
+NCT06603233,Healthcare Professional Training and Education,Visual,Dental and Oral Health,no,,yes,Irem,2023,test,False,True
+NCT06796036,Screening and Predictive Modeling,Text,Respiratory Conditions,yes,,yes,Irem,2025,test,False,True
+NCT04910984,Unclear,Text,Infectious Disease,no,,yes,Irem,2025,test,True,False
+NCT07121972,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Irem,2025,test,False,True
+NCT07280065,Image-Based Computer-Guided Analysis,Visual,Neurological and Mental Health,no,,yes,Irem,2026,test,False,True
+NCT06759012,Screening and Predictive Modeling,Text,Ophthalmology and Sensory Health,yes,,yes,Irem,2025,test,True,False
+NCT05976672,"Patient Education, Self-Management, and Remote Care",Multimodal,Neurological and Mental Health,no,,yes,Irem,2023,dev,False,True
+NCT04110756,Screening and Predictive Modeling,Multimodal,Cancer,no,,yes,Irem,2024,dev,False,True
+NCT06570122,Screening and Predictive Modeling,Text,Neurological and Mental Health,no,,yes,Irem,2024,test,False,True
+NCT07160842,Screening and Predictive Modeling,Visual,Infectious Disease,no,,yes,Irem,2024,test,False,True
+NCT05406778,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Irem,2022,test,False,True
+NCT07042789,Screening and Predictive Modeling,Multimodal,Human Behavior,yes,,yes,Irem,2024,test,False,True
+NCT05284227,Screening and Predictive Modeling,Structured Clinical Data,"General Medicine, Healthcare Education & Support",no,,yes,Irem,2023,test,False,True
+NCT06794840,Screening and Predictive Modeling,Structured Clinical Data,Infectious Disease,no,,yes,Irem,2025,test,False,True
+NCT04339374,"Patient Education, Self-Management, and Remote Care",Visual,Cancer,no,,yes,Irem,2023,test,True,False
+NCT06041945,Intervention Planning and Optimization,Visual,Cancer,no,,yes,Irem,2023,dev,False,True
+NCT06697496,Intervention Planning and Optimization,Text,Cancer,no,,yes,Irem,2026,test,False,True
+NCT06856096,Image-Based Computer-Guided Analysis,Visual,Neurological and Mental Health,no,,yes,Irem,2025,test,False,True
+NCT06902688,Healthcare Professional Training and Education,Unclear,Other,no,,yes,Nevruz,2025,test,False,True
+NCT07275190,Screening and Predictive Modeling,Structured Clinical Data,Rheumatological and Autoimmune Disorders,no,,yes,Nevruz,2025,test,False,True
+NCT06839170,Screening and Predictive Modeling,Multimodal,Ophthalmology and Sensory Health,yes,,yes,Nevruz,2025,test,False,True
+NCT06217926,Healthcare Professional Training and Education,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Nevruz,2024,test,False,True
+NCT05372549,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Nevruz,2022,test,False,True
+NCT06937138,"Patient Education, Self-Management, and Remote Care",Visual,Musculoskeletal Health,no,,yes,Nevruz,2025,test,False,True
+NCT06770998,Unclear,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Nevruz,2025,dev,False,True
+NCT06984458,"Patient Education, Self-Management, and Remote Care",Multimodal,Neurological and Mental Health,no,,yes,Nevruz,2025,test,False,True
+NCT06735547,Image-Based Computer-Guided Analysis,Unclear,Musculoskeletal Health,no,,yes,Nevruz,2023,test,False,True
+NCT07000721,Healthcare Professional Training and Education,Visual,Cancer,no,,yes,Nevruz,2023,test,False,True
+NCT07261059,Image-Based Computer-Guided Analysis,Text,Cancer,no,,yes,Nevruz,2025,test,False,True
+NCT06819241,Screening and Predictive Modeling,Text,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT05603923,Screening and Predictive Modeling,Audio/Speech,Neurological and Mental Health,no,,yes,Nevruz,2023,test,False,True
+NCT07066046,Screening and Predictive Modeling,Unclear,Cancer,no,,yes,Nevruz,2025,test,False,True
+NCT06637826,Intervention Planning and Optimization,Unclear,Human Behavior,no,,yes,Nevruz,2024,test,False,True
+NCT06019663,Image-Based Computer-Guided Analysis,Unclear,Neurological and Mental Health,no,,yes,Nevruz,2024,test,False,True
+NCT06596993,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Musculoskeletal Health,yes,,yes,Nevruz,2023,test,False,True
+NCT07074015,Screening and Predictive Modeling,Visual,"Women's, Reproductive, and Maternal Health",no,,yes,Nevruz,2026,test,False,True
+NCT07132125,Screening and Predictive Modeling,Text,Infectious Disease,yes,,yes,Nevruz,2025,test,False,True
+NCT05859048,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,dev,False,True
+NCT06567340,Screening and Predictive Modeling,Structured Clinical Data,Neurological and Mental Health,no,,yes,Nevruz,2025,test,False,True
+NCT05343585,Screening and Predictive Modeling,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2022,test,False,True
+NCT07280026,Screening and Predictive Modeling,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2025,test,False,True
+NCT07069504,Screening and Predictive Modeling,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Nevruz,2025,test,False,True
+NCT06699433,Image-Based Computer-Guided Analysis,Unclear,Respiratory Conditions,no,,yes,Nevruz,2024,dev,False,True
+NCT06637774,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Nevruz,2022,test,False,True
+NCT05941689,Screening and Predictive Modeling,Visual,Other,no,,yes,Nevruz,2023,test,False,True
+NCT06478108,Healthcare Professional Training and Education,Structured Clinical Data,Cancer,no,,yes,Nevruz,2024,test,False,True
+NCT05988515,Screening and Predictive Modeling,Audio/Speech,Speech and Communication,no,,yes,Nevruz,2024,test,False,True
+NCT05322460,Image-Based Computer-Guided Analysis,Unclear,Cancer,no,,yes,Nevruz,2023,test,False,True
+NCT06985862,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT05284526,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Nevruz,2022,test,False,True
+NCT06779422,Healthcare Professional Training and Education,Multimodal,Neurological and Mental Health,yes,,yes,Nevruz,2025,test,False,True
+NCT06664866,Screening and Predictive Modeling,Visual,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,test,False,True
+NCT06542094,Image-Based Computer-Guided Analysis,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Nevruz,2024,test,False,True
+NCT07113938,Screening and Predictive Modeling,Audio/Speech,"General Medicine, Healthcare Education & Support",yes,,yes,Nevruz,2025,test,False,True
+NCT06642948,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Nevruz,2024,test,False,True
+NCT06638398,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Nevruz,2024,test,False,True
+NCT05463406,Screening and Predictive Modeling,Visual,Respiratory Conditions,no,,yes,Nevruz,2022,test,False,True
+NCT06214520,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,test,False,True
+NCT06541288,Screening and Predictive Modeling,Multimodal,Cancer,no,,yes,Nevruz,2024,test,False,True
+NCT05495126,Image-Based Computer-Guided Analysis,Multimodal,Neurological and Mental Health,no,,yes,Nevruz,2023,test,False,True
+NCT06813066,Screening and Predictive Modeling,Text,Other,yes,,yes,Nevruz,2025,dev,False,True
+NCT06713122,Screening and Predictive Modeling,Unclear,Cancer,no,,yes,Nevruz,2025,test,False,True
+NCT06624605,Healthcare Professional Training and Education,Text,Ophthalmology and Sensory Health,yes,,yes,Nevruz,2024,test,False,True
+NCT07099261,Screening and Predictive Modeling,Unclear,Dental and Oral Health,no,,yes,Nevruz,2025,test,False,True
+NCT05893420,Screening and Predictive Modeling,Structured Clinical Data,Respiratory Conditions,no,,yes,Nevruz,2024,test,False,True
+NCT05168150,Intervention Planning and Optimization,Unclear,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2022,test,False,True
+NCT06887595,Image-Based Computer-Guided Analysis,Visual,Musculoskeletal Health,no,,yes,Nevruz,2025,test,True,False
+NCT06767228,Screening and Predictive Modeling,Visual,Musculoskeletal Health,no,,yes,Nevruz,2025,test,False,True
+NCT07010328,Screening and Predictive Modeling,Visual,Neurological and Mental Health,no,,yes,Nevruz,2024,test,False,True
+NCT07187934,Screening and Predictive Modeling,Visual,"Women's, Reproductive, and Maternal Health",no,,yes,Nevruz,2025,dev,False,True
+NCT07251907,Screening and Predictive Modeling,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Nevruz,2025,test,False,True
+NCT07234539,Healthcare Professional Training and Education,Text,Cancer,yes,,yes,Nevruz,2025,test,False,True
+NCT06974539,Screening and Predictive Modeling,Visual,Cancer,no,no,yes,Nevruz,2025,test,False,True
+NCT06818175,Screening and Predictive Modeling,Visual,Musculoskeletal Health,no,,yes,Nevruz,2023,dev,False,True
+NCT05762939,Healthcare Professional Training and Education,Text,Neurological and Mental Health,no,,yes,Nevruz,2022,test,False,True
+NCT07143903,Image-Based Computer-Guided Analysis,Unclear,"Women's, Reproductive, and Maternal Health",no,,yes,Nevruz,2024,test,False,True
+NCT06791759,Screening and Predictive Modeling,Unclear,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2024,test,False,True
+NCT07066462,Intervention Planning and Optimization,Physiological Signals & Sensor Data,Other,no,,yes,Nevruz,2025,test,False,True
+NCT05791227,Screening and Predictive Modeling,Visual,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT06266169,Healthcare Professional Training and Education,Visual,"Women's, Reproductive, and Maternal Health",no,,yes,Nevruz,2023,test,False,True
+NCT07180446,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,True,False
+NCT05139186,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Nevruz,2022,test,False,True
+NCT06771726,Screening and Predictive Modeling,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2024,test,False,True
+NCT06686459,Healthcare Professional Training and Education,Unclear,Cancer,no,,yes,Nevruz,2025,dev,False,True
+NCT05365646,Intervention Planning and Optimization,Physiological Signals & Sensor Data,Ophthalmology and Sensory Health,no,,yes,Nevruz,2022,test,False,True
+NCT06229379,Screening and Predictive Modeling,Text,Ophthalmology and Sensory Health,yes,,yes,Nevruz,2023,test,False,True
+NCT07023471,Image-Based Computer-Guided Analysis,Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Nevruz,2025,test,False,True
+NCT07189611,Screening and Predictive Modeling,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Nevruz,2026,test,False,True
+NCT06713239,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,test,False,True
+NCT07238439,Image-Based Computer-Guided Analysis,Unclear,Neurological and Mental Health,no,,yes,Nevruz,2025,test,False,True
+NCT06469372,Image-Based Computer-Guided Analysis,Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,test,False,True
+NCT06740487,Screening and Predictive Modeling,Unclear,Neurological and Mental Health,no,,yes,Nevruz,2025,test,False,True
+NCT05666193,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Nevruz,2023,test,False,True
+NCT06017687,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2023,test,False,True
+NCT03974828,Image-Based Computer-Guided Analysis,Structured Clinical Data,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2025,test,False,True
+NCT06688565,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,dev,False,True
+NCT06683963,Screening and Predictive Modeling,Unclear,Musculoskeletal Health,no,,yes,Nevruz,2024,test,False,True
+NCT07126457,Intervention Planning and Optimization,Unclear,Cancer,no,,yes,Nevruz,2025,dev,False,True
+NCT06232187,Screening and Predictive Modeling,Visual,Other,no,,yes,Nevruz,2024,test,False,True
+NCT06999226,"Patient Education, Self-Management, and Remote Care",Text,Rheumatological and Autoimmune Disorders,yes,,yes,Nevruz,2025,test,False,True
+NCT06077435,Healthcare Professional Training and Education,Visual,Cancer,no,,yes,Nevruz,2023,test,False,True
+NCT05549648,"Patient Education, Self-Management, and Remote Care",Unclear,Dental and Oral Health,no,,yes,Nevruz,2022,dev,False,True
+NCT07135726,Screening and Predictive Modeling,Text,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2025,test,False,True
+NCT07232043,Screening and Predictive Modeling,Structured Clinical Data,Cancer,no,,yes,Nevruz,2026,test,False,True
+NCT05290272,Screening and Predictive Modeling,Visual,Musculoskeletal Health,no,,yes,Nevruz,2023,test,False,True
+NCT06178900,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,test,False,True
+NCT06525181,Healthcare Professional Training and Education,Text,Cancer,yes,,yes,Nevruz,2024,test,False,True
+NCT06790134,Image-Based Computer-Guided Analysis,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2025,test,False,True
+NCT07231627,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Nevruz,2026,test,False,True
+NCT06293183,Healthcare Professional Training and Education,Behavioral & Interaction Data,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,test,False,True
+NCT07273812,Image-Based Computer-Guided Analysis,Text,Cancer,no,,yes,Nevruz,2026,test,False,True
+NCT05810428,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Nevruz,2023,test,False,True
+NCT06086951,Screening and Predictive Modeling,Text,Neurological and Mental Health,yes,,yes,Nevruz,2023,test,False,True
+NCT06901037,Image-Based Computer-Guided Analysis,Text,Human Behavior,no,,yes,Nevruz,2025,test,False,True
+NCT05648175,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Nevruz,2022,test,False,True
+NCT06498674,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Nevruz,2024,test,True,False
+NCT06871150,Screening and Predictive Modeling,Unclear,Cancer,no,,yes,Nevruz,2025,test,False,True
+NCT06997510,Image-Based Computer-Guided Analysis,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT06920238,Screening and Predictive Modeling,Text,Neurological and Mental Health,yes,,yes,Nevruz,2025,test,False,True
+NCT05240625,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Nevruz,2022,test,False,True
+NCT07160491,Intervention Planning and Optimization,Unclear,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT07168382,Screening and Predictive Modeling,Text,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2025,dev,False,True
+NCT06017843,Screening and Predictive Modeling,Structured Clinical Data,Infectious Disease,no,,yes,Nevruz,2023,test,False,True
+NCT05058690,Screening and Predictive Modeling,Visual,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT06017089,Screening and Predictive Modeling,Unclear,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2023,dev,False,True
+NCT05386849,Image-Based Computer-Guided Analysis,Unclear,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2022,test,False,True
+NCT06255613,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Respiratory Conditions,no,,yes,Nevruz,2024,dev,False,True
+NCT07163455,Healthcare Professional Training and Education,Behavioral & Interaction Data,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,dev,True,False
+NCT06113757,Screening and Predictive Modeling,Unclear,Infectious Disease,no,,yes,Nevruz,2022,test,False,True
+NCT05338905,Screening and Predictive Modeling,Structured Clinical Data,Cancer,no,,yes,Nevruz,2022,test,False,True
+NCT06743022,Screening and Predictive Modeling,Visual,Respiratory Conditions,no,,yes,Nevruz,2025,test,False,True
+NCT05676788,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Nevruz,2023,test,False,True
+NCT07133724,Healthcare Professional Training and Education,Multimodal,Musculoskeletal Health,no,,yes,Nevruz,2025,dev,False,True
+NCT05963724,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Nevruz,2022,dev,False,True
+NCT06400927,Image-Based Computer-Guided Analysis,Unclear,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,test,False,True
+NCT07025096,Healthcare Professional Training and Education,Unclear,Respiratory Conditions,no,,yes,Nevruz,2025,test,False,True
+NCT04763109,Intervention Planning and Optimization,Visual,Cancer,no,,yes,Nevruz,2022,test,False,True
+NCT07127471,Image-Based Computer-Guided Analysis,Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Nevruz,2025,test,False,True
+NCT05650255,Image-Based Computer-Guided Analysis,Physiological Signals & Sensor Data,Musculoskeletal Health,no,,yes,Nevruz,2022,test,False,True
+NCT06291714,Image-Based Computer-Guided Analysis,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,test,False,True
+NCT06754826,Screening and Predictive Modeling,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Nevruz,2025,test,False,True
+NCT07167264,Image-Based Computer-Guided Analysis,Multimodal,Cancer,no,yes,yes,Nevruz,2025,dev,False,True
+NCT07253571,Screening and Predictive Modeling,Text,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2025,test,False,True
+NCT06448234,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,dev,False,True
+NCT07058064,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cancer,no,,yes,Nevruz,2025,test,False,True
+NCT05668611,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2023,dev,False,True
+NCT06746909,Screening and Predictive Modeling,Unclear,Neurological and Mental Health,no,,yes,Nevruz,2022,test,False,True
+NCT05481593,"Patient Education, Self-Management, and Remote Care",Unclear,Human Behavior,no,,yes,Nevruz,2024,test,False,True
+NCT07206602,Screening and Predictive Modeling,Unclear,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT07031167,Image-Based Computer-Guided Analysis,Multimodal,Neurological and Mental Health,no,,yes,Nevruz,2025,dev,False,True
+NCT07037966,Screening and Predictive Modeling,Visual,Rheumatological and Autoimmune Disorders,no,,yes,Nevruz,2025,test,False,True
+NCT07088237,Image-Based Computer-Guided Analysis,Multimodal,Neurological and Mental Health,no,,yes,Nevruz,2026,test,True,False
+NCT06406075,Screening and Predictive Modeling,Unclear,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2024,test,False,True
+NCT07113223,Image-Based Computer-Guided Analysis,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT05744180,Screening and Predictive Modeling,Unclear,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2023,test,False,True
+NCT05369156,Image-Based Computer-Guided Analysis,Multimodal,Neurological and Mental Health,no,,yes,Nevruz,2022,test,False,True
+NCT06550960,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Other,no,,yes,Nevruz,2024,test,False,True
+NCT06985680,Screening and Predictive Modeling,Text,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,test,False,True
+NCT07075679,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Nevruz,2025,test,False,True
+NCT07185048,Screening and Predictive Modeling,Visual,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT06842446,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT06169020,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2023,test,False,True
+NCT05231824,"Patient Education, Self-Management, and Remote Care",Unclear,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2022,test,False,True
+NCT07006961,Image-Based Computer-Guided Analysis,Text,Neurological and Mental Health,yes,,yes,Nevruz,2025,test,False,True
+NCT06216483,Screening and Predictive Modeling,Structured Clinical Data,Neurological and Mental Health,no,,yes,Nevruz,2024,test,False,True
+NCT05990218,Screening and Predictive Modeling,Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Nevruz,2023,test,False,True
+NCT06318559,Healthcare Professional Training and Education,Visual,Cancer,no,,yes,Nevruz,2022,test,False,True
+NCT06446596,Image-Based Computer-Guided Analysis,Visual,Musculoskeletal Health,no,,yes,Nevruz,2024,test,False,True
+NCT06672419,Screening and Predictive Modeling,Visual,Musculoskeletal Health,no,,yes,Nevruz,2025,test,True,False
+NCT07132281,Screening and Predictive Modeling,Text,Neurological and Mental Health,no,,yes,Nevruz,2025,test,False,True
+NCT06622863,Screening and Predictive Modeling,Visual,Dental and Oral Health,yes,,yes,Nevruz,2024,test,False,True
+NCT06582719,Screening and Predictive Modeling,Text,"Women's, Reproductive, and Maternal Health",yes,,yes,Nevruz,2025,test,False,True
+NCT06589934,Screening and Predictive Modeling,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2025,test,False,True
+NCT06163781,Screening and Predictive Modeling,Structured Clinical Data,Other,no,,yes,Nevruz,2024,test,False,True
+NCT06738667,Screening and Predictive Modeling,Multimodal,Musculoskeletal Health,no,,yes,Nevruz,2025,test,False,True
+NCT05730192,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Nevruz,2023,test,True,False
+NCT07046234,Screening and Predictive Modeling,Visual,Respiratory Conditions,no,,yes,Nevruz,2025,test,False,True
+NCT06911645,Screening and Predictive Modeling,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Nevruz,2024,test,False,True
+NCT06805045,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Nevruz,2024,test,False,True
+NCT07237672,Intervention Planning and Optimization,Unclear,Cancer,no,,yes,Nevruz,2025,test,False,True
+NCT06190795,Screening and Predictive Modeling,Visual,Neurological and Mental Health,no,,yes,Nevruz,2024,test,False,True
+NCT07246551,Screening and Predictive Modeling,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2025,test,False,True
+NCT06616896,Screening and Predictive Modeling,Multimodal,Musculoskeletal Health,no,,yes,Nevruz,2024,test,False,True
+NCT06907927,Image-Based Computer-Guided Analysis,Text,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2025,test,False,True
+NCT07160985,Screening and Predictive Modeling,Multimodal,Human Behavior,no,,yes,Nevruz,2025,test,True,False
+NCT04949776,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Nevruz,2022,test,False,True
+NCT07147413,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT05824546,Image-Based Computer-Guided Analysis,Visual,Musculoskeletal Health,no,,yes,Nevruz,2023,test,False,True
+NCT07267962,Screening and Predictive Modeling,Text,Musculoskeletal Health,yes,,yes,Nevruz,2025,dev,False,True
+NCT07231718,Screening and Predictive Modeling,Visual,Neurological and Mental Health,no,,yes,Nevruz,2025,test,False,True
+NCT06260488,Healthcare Professional Training and Education,Visual,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,test,False,True
+NCT05509283,Image-Based Computer-Guided Analysis,Structured Clinical Data,Infectious Disease,no,,yes,Nevruz,2022,test,False,True
+NCT07039279,Screening and Predictive Modeling,Text,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2026,test,False,True
+NCT06645405,Screening and Predictive Modeling,Visual,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,test,False,True
+NCT06575361,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Nevruz,2024,test,False,True
+NCT06280170,Image-Based Computer-Guided Analysis,Text,Neurological and Mental Health,no,,yes,Nevruz,2024,test,False,True
+NCT06965296,Screening and Predictive Modeling,Text,Neurological and Mental Health,no,,yes,Nevruz,2026,test,False,True
+NCT06458452,Screening and Predictive Modeling,Audio/Speech,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,test,False,True
+NCT06590415,Healthcare Professional Training and Education,Visual,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,test,False,True
+NCT06876259,Healthcare Professional Training and Education,Visual,Respiratory Conditions,no,,yes,Nevruz,2025,dev,False,True
+NCT06653673,Screening and Predictive Modeling,Text,Cardiovascular and Metabolic Disease,yes,,yes,Nevruz,2024,test,False,True
+NCT06776588,Healthcare Professional Training and Education,Multimodal,Cancer,no,,yes,Nevruz,2025,dev,False,True
+NCT05912361,Image-Based Computer-Guided Analysis,Visual,Dental and Oral Health,no,,yes,Nevruz,2023,test,False,True
+NCT06599996,Image-Based Computer-Guided Analysis,Multimodal,Speech and Communication,no,,yes,Nevruz,2024,dev,False,True
+NCT07087288,Screening and Predictive Modeling,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2025,test,False,True
+NCT06848400,Healthcare Professional Training and Education,Visual,Cancer,no,,yes,Nevruz,2025,test,False,True
+NCT05875090,Image-Based Computer-Guided Analysis,Visual,Ophthalmology and Sensory Health,no,,yes,Nevruz,2023,test,False,True
+NCT06785051,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Nevruz,2025,test,False,True
+NCT06980701,Healthcare Professional Training and Education,Visual,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT06470412,Healthcare Professional Training and Education,Multimodal,Rheumatological and Autoimmune Disorders,no,,yes,Nevruz,2023,test,False,True
+NCT06980467,Healthcare Professional Training and Education,Text,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2025,test,False,True
+NCT07237607,Image-Based Computer-Guided Analysis,Text,Neurological and Mental Health,no,,yes,Nevruz,2026,test,False,True
+NCT06911632,Healthcare Professional Training and Education,Physiological Signals & Sensor Data,Respiratory Conditions,no,,yes,Nevruz,2025,test,False,True
+NCT05497830,Image-Based Computer-Guided Analysis,Structured Clinical Data,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2022,test,False,True
+NCT06685367,Intervention Planning and Optimization,Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,test,False,True
+NCT06728241,Healthcare Professional Training and Education,Unclear,Neurological and Mental Health,no,,yes,Nevruz,2024,test,False,True
+NCT07057531,Image-Based Computer-Guided Analysis,Unclear,Cancer,no,,yes,Nevruz,2025,test,False,True
+NCT05937451,Healthcare Professional Training and Education,Structured Clinical Data,Gastrointestinal and Hepatic Disorders,no,,yes,Nevruz,2023,test,False,True
+NCT07230431,Screening and Predictive Modeling,Unclear,Respiratory Conditions,no,,yes,Nevruz,2025,test,False,True
+NCT05118022,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Other,no,,yes,Nevruz,2022,test,False,True
+NCT06511102,Image-Based Computer-Guided Analysis,Text,Neurological and Mental Health,yes,,yes,Nevruz,2024,test,False,True
+NCT06297902,Intervention Planning and Optimization,Unclear,Cancer,no,,yes,Nevruz,2024,test,False,True
+NCT06886451,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Cancer,no,,yes,Nevruz,2025,dev,True,False
+NCT07213869,Intervention Planning and Optimization,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Nevruz,2026,dev,False,True
+NCT07116902,Healthcare Professional Training and Education,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2026,test,False,True
+NCT07035977,"Patient Education, Self-Management, and Remote Care",Visual,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,dev,True,False
+NCT06108037,Screening and Predictive Modeling,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Nevruz,2023,test,False,True
+NCT06878469,Intervention Planning and Optimization,Multimodal,Cancer,no,,yes,Nevruz,2025,test,False,True
+NCT07121283,"Patient Education, Self-Management, and Remote Care",Visual,Musculoskeletal Health,no,,yes,Nevruz,2025,dev,False,True
+NCT07132151,Screening and Predictive Modeling,Unclear,"Women's, Reproductive, and Maternal Health",no,,yes,Nevruz,2025,test,False,True
+NCT06693921,"Patient Education, Self-Management, and Remote Care",Visual,Musculoskeletal Health,no,,yes,Nevruz,2024,test,False,True
+NCT05414448,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Nevruz,2023,test,False,True
+NCT07077616,Healthcare Professional Training and Education,Unclear,Cancer,no,,yes,Nevruz,2025,test,False,True
+NCT05594576,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Nevruz,2022,test,False,True
+NCT06173258,"Patient Education, Self-Management, and Remote Care",Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Nevruz,2023,test,False,True
+NCT06699615,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Cancer,no,,yes,Nevruz,2024,test,False,True
+NCT07027891,Healthcare Professional Training and Education,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT06403813,Screening and Predictive Modeling,Unclear,Neurological and Mental Health,no,,yes,Nevruz,2024,test,False,True
+NCT07127887,Image-Based Computer-Guided Analysis,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Nevruz,2025,test,False,True
+NCT06462352,Screening and Predictive Modeling,Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Nevruz,2024,test,False,True
+NCT06418971,Intervention Planning and Optimization,Unclear,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2025,test,False,True
+NCT06971471,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Nevruz,2025,test,False,True
+NCT06410521,Healthcare Professional Training and Education,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT07270926,Healthcare Professional Training and Education,Unclear,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2026,test,False,True
+NCT06647225,Screening and Predictive Modeling,Visual,Musculoskeletal Health,no,,yes,Nevruz,2024,dev,True,False
+NCT05424952,Healthcare Professional Training and Education,Text,Infectious Disease,no,,yes,Nevruz,2022,test,False,True
+NCT06609174,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,dev,False,True
+NCT06916247,"Patient Education, Self-Management, and Remote Care",Unclear,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2024,dev,False,True
+NCT06726447,Screening and Predictive Modeling,Unclear,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2024,test,False,True
+NCT06151626,"Patient Education, Self-Management, and Remote Care",Unclear,Neurological and Mental Health,no,,yes,Nevruz,2023,test,False,True
+NCT06593314,"Patient Education, Self-Management, and Remote Care",Visual,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT05400785,"Patient Education, Self-Management, and Remote Care",Behavioral & Interaction Data,Neurological and Mental Health,no,,yes,Nevruz,2022,test,False,True
+NCT06987890,"Patient Education, Self-Management, and Remote Care",Multimodal,Cancer,no,,yes,Nevruz,2025,dev,True,False
+NCT06032390,"Patient Education, Self-Management, and Remote Care",Visual,Cancer,no,,yes,Nevruz,2024,test,False,True
+NCT07207993,"Patient Education, Self-Management, and Remote Care",Unclear,Neurological and Mental Health,no,,yes,Nevruz,2025,dev,True,False
+NCT07202975,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Musculoskeletal Health,no,,yes,Nevruz,2027,test,False,True
+NCT05584098,Clinical Workflow and Operations Support,Structured Clinical Data,Infectious Disease,no,,yes,Nevruz,2022,test,False,True
+NCT06515665,Screening and Predictive Modeling,Unclear,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT06033534,Screening and Predictive Modeling,Unclear,Musculoskeletal Health,no,,yes,Nevruz,2023,test,False,True
+NCT06615609,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT06656312,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Nevruz,2024,test,False,True
+NCT05884775,Screening and Predictive Modeling,Text,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,True,False
+NCT06373939,Screening and Predictive Modeling,Multimodal,Respiratory Conditions,no,,yes,Nevruz,2024,test,False,True
+NCT05264701,Screening and Predictive Modeling,Unclear,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2022,test,False,True
+NCT06914492,Screening and Predictive Modeling,Text,Neurological and Mental Health,yes,,yes,Nevruz,2025,test,False,True
+NCT05721157,Intervention Planning and Optimization,Visual,Musculoskeletal Health,no,,yes,Nevruz,2023,test,False,True
+NCT06783465,Screening and Predictive Modeling,Unclear,Neurological and Mental Health,yes,,yes,Nevruz,2025,test,False,True
+NCT06602882,"Patient Education, Self-Management, and Remote Care",Text,Cancer,no,,yes,Nevruz,2023,test,False,True
+NCT06042543,Image-Based Computer-Guided Analysis,Multimodal,Cancer,no,,yes,Nevruz,2023,dev,False,True
+NCT06211660,Screening and Predictive Modeling,Visual,Human Behavior,no,,yes,Nevruz,2024,test,False,True
+NCT07179185,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT05608824,"Patient Education, Self-Management, and Remote Care",Visual,Musculoskeletal Health,no,,yes,Nevruz,2023,test,False,True
+NCT06859840,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Nevruz,2025,test,True,False
+NCT06319482,Screening and Predictive Modeling,Unclear,Respiratory Conditions,no,,yes,Nevruz,2024,test,False,True
+NCT07009210,Screening and Predictive Modeling,Unclear,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT06636110,Screening and Predictive Modeling,Unclear,"Women's, Reproductive, and Maternal Health",no,,yes,Nevruz,2025,test,False,True
+NCT06224205,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Neurological and Mental Health,no,,yes,Sweta,2023,test,False,True
+NCT07077057,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,False,True
+NCT05455411,"Patient Education, Self-Management, and Remote Care",Audio/Speech,Speech and Communication,no,,yes,Sweta,2022,dev,False,True
+NCT06486467,"Patient Education, Self-Management, and Remote Care",Visual,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2024,test,False,True
+NCT06633393,Intervention Planning and Optimization,Structured Clinical Data,Ophthalmology and Sensory Health,no,,yes,Sweta,2024,test,False,True
+NCT06654128,Screening and Predictive Modeling,Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Sweta,2024,test,False,True
+NCT05268263,Screening and Predictive Modeling,Structured Clinical Data,Respiratory Conditions,no,,yes,Sweta,2022,test,False,True
+NCT06381921,Image-Based Computer-Guided Analysis,Physiological Signals & Sensor Data,Gastrointestinal and Hepatic Disorders,no,,yes,Sweta,2025,test,False,True
+NCT06725147,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,yes,,yes,Sweta,2025,test,False,True
+NCT04948632,Image-Based Computer-Guided Analysis,Structured Clinical Data,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2022,test,False,True
+NCT07140250,"Patient Education, Self-Management, and Remote Care",Text,Respiratory Conditions,yes,,yes,Sweta,2024,test,False,True
+NCT07096518,Intervention Planning and Optimization,Text,Respiratory Conditions,yes,,yes,Sweta,2025,test,False,True
+NCT06785155,"Patient Education, Self-Management, and Remote Care",Text,Ophthalmology and Sensory Health,yes,,yes,Sweta,2025,test,False,True
+NCT06002191,"Patient Education, Self-Management, and Remote Care",Social Media,Neurological and Mental Health,no,,yes,Sweta,2023,test,False,True
+NCT05369143,Intervention Planning and Optimization,Multimodal,Neurological and Mental Health,no,,yes,Sweta,2022,test,False,True
+NCT06952816,Screening and Predictive Modeling,Multimodal,Respiratory Conditions,no,,yes,Sweta,2025,test,True,False
+NCT06062433,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Respiratory Conditions,no,,yes,Sweta,2023,test,False,True
+NCT07108660,Screening and Predictive Modeling,Structured Clinical Data,Infectious Disease,no,,yes,Sweta,2025,test,False,True
+NCT07238842,Intervention Planning and Optimization,Structured Clinical Data,Neurological and Mental Health,no,no,yes,Sweta,2025,test,False,True
+NCT07203885,Screening and Predictive Modeling,Structured Clinical Data,Cancer,no,,yes,Sweta,2025,test,False,True
+NCT07144618,Screening and Predictive Modeling,Multimodal,Cancer,no,no,yes,Sweta,2025,test,False,True
+NCT07010679,"Patient Education, Self-Management, and Remote Care",Text,Respiratory Conditions,yes,,yes,Sweta,2025,test,False,True
+NCT05919342,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2022,dev,False,True
+NCT06988943,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Sweta,2024,dev,False,True
+NCT07205835,Intervention Planning and Optimization,Structured Clinical Data,Musculoskeletal Health,no,,yes,Sweta,2024,test,False,True
+NCT05516108,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Sweta,2022,test,False,True
+NCT06452004,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Sweta,2022,test,False,True
+NCT06845878,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,yes,,yes,Sweta,2025,test,False,True
+NCT06801314,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,False,True
+NCT05479643,Intervention Planning and Optimization,Audio/Speech,Speech and Communication,no,,yes,Sweta,2025,test,False,True
+NCT07273513,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2026,test,False,True
+NCT07084779,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Sweta,2025,dev,False,True
+NCT06458296,Intervention Planning and Optimization,Biomarker/Omics Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2024,test,False,True
+NCT02968069,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Sweta,2025,test,False,True
+NCT06766383,Healthcare Professional Training and Education,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Sweta,2024,test,False,True
+NCT06657573,"Patient Education, Self-Management, and Remote Care",Text,Infectious Disease,yes,,yes,Sweta,2024,test,False,True
+NCT06495645,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Sweta,2024,test,False,True
+NCT07160972,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,False,True
+NCT06609642,Intervention Planning and Optimization,Multimodal,Neurological and Mental Health,no,,yes,Sweta,2025,test,False,True
+NCT06960551,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,"Women's, Reproductive, and Maternal Health",no,,yes,Sweta,2025,test,False,True
+NCT07183202,Healthcare Professional Training and Education,Text,Cancer,no,,yes,Sweta,2025,dev,True,False
+NCT07171502,Image-Based Computer-Guided Analysis,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2025,test,False,True
+NCT06769867,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,yes,,yes,Sweta,2025,dev,False,True
+NCT07138937,Image-Based Computer-Guided Analysis,Visual,Dental and Oral Health,no,,yes,Sweta,2024,test,False,True
+NCT05701657,Screening and Predictive Modeling,Multimodal,Human Behavior,no,,yes,Sweta,2023,test,True,False
+NCT06684457,"Patient Education, Self-Management, and Remote Care",Text,Cardiovascular and Metabolic Disease,yes,,yes,Sweta,2024,test,False,True
+NCT07074808,Clinical Workflow and Operations Support,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2024,test,False,True
+NCT07078240,Healthcare Professional Training and Education,Unclear,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2027,test,False,True
+NCT07217808,Screening and Predictive Modeling,Structured Clinical Data,Gastrointestinal and Hepatic Disorders,no,,yes,Sweta,2028,test,False,True
+NCT06614049,"Patient Education, Self-Management, and Remote Care",Text,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2024,dev,False,True
+NCT05797974,Screening and Predictive Modeling,Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2024,test,False,True
+NCT06988020,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Sweta,2025,test,False,True
+NCT05723523,Screening and Predictive Modeling,Structured Clinical Data,Neurological and Mental Health,no,,yes,Sweta,2023,test,False,True
+NCT06901960,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,False,True
+NCT07102810,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Sweta,2025,dev,False,True
+NCT06208423,Healthcare Professional Training and Education,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Sweta,2023,test,False,True
+NCT07200427,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Cancer,no,,yes,Sweta,2025,dev,False,True
+NCT06061822,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,False,True
+NCT06289322,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Sweta,2025,test,True,False
+NCT06472297,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2024,test,False,True
+NCT06753318,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Sweta,2025,test,False,True
+NCT05921773,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Sweta,2023,test,False,True
+NCT06882356,Image-Based Computer-Guided Analysis,Visual,Ophthalmology and Sensory Health,no,,yes,Sweta,2025,dev,True,False
+NCT07108569,Image-Based Computer-Guided Analysis,Visual,Cancer,yes,,yes,Sweta,2024,test,False,True
+NCT06955702,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Sweta,2023,test,False,True
+NCT06161181,Intervention Planning and Optimization,Structured Clinical Data,Cancer,no,,yes,Sweta,2023,test,False,True
+NCT06978075,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Sweta,2025,test,False,True
+NCT06910956,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Sweta,2025,test,True,False
+NCT07276022,Healthcare Professional Training and Education,Behavioral & Interaction Data,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2025,test,False,True
+NCT06525831,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Sweta,2025,test,False,True
+NCT07018973,Healthcare Professional Training and Education,Multimodal,"General Medicine, Healthcare Education & Support",yes,,yes,Sweta,2025,test,False,True
+NCT05611151,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Sweta,2023,test,False,True
+NCT07004231,"Patient Education, Self-Management, and Remote Care",Text,Human Behavior,no,no,yes,Sweta,2025,test,False,True
+NCT07133919,"Patient Education, Self-Management, and Remote Care",Text,Dental and Oral Health,yes,,yes,Sweta,2025,test,False,True
+NCT07026136,"Patient Education, Self-Management, and Remote Care",Text,Speech and Communication,no,,yes,Sweta,2025,test,False,True
+NCT06459128,"Patient Education, Self-Management, and Remote Care",Behavioral & Interaction Data,Neurological and Mental Health,no,,yes,Sweta,2024,test,False,True
+NCT06240234,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2024,test,False,True
+NCT05096286,Intervention Planning and Optimization,Visual,Cancer,no,,yes,Sweta,2022,dev,False,True
+NCT04526600,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Sweta,2022,test,False,True
+NCT06801093,"Patient Education, Self-Management, and Remote Care",Unclear,Human Behavior,no,,yes,Sweta,2025,test,False,True
+NCT06569667,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Neurological and Mental Health,no,,yes,Sweta,2025,dev,False,True
+NCT07068919,Screening and Predictive Modeling,Structured Clinical Data,Neurological and Mental Health,no,,yes,Sweta,2025,test,False,True
+NCT06518200,Screening and Predictive Modeling,Structured Clinical Data,Cancer,no,,yes,Sweta,2026,dev,False,True
+NCT06355557,Image-Based Computer-Guided Analysis,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2024,test,False,True
+NCT06365099,Screening and Predictive Modeling,Structured Clinical Data,Neurological and Mental Health,no,,yes,Sweta,2024,test,False,True
+NCT06512064,Screening and Predictive Modeling,Structured Clinical Data,Respiratory Conditions,no,,yes,Sweta,2024,test,False,True
+NCT06493175,Clinical Workflow and Operations Support,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Sweta,2023,test,False,True
+NCT04999436,"Patient Education, Self-Management, and Remote Care",Text,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2022,test,False,True
+NCT06806163,Screening and Predictive Modeling,Structured Clinical Data,Neurological and Mental Health,no,,yes,Sweta,2025,test,False,True
+NCT06481436,"Patient Education, Self-Management, and Remote Care",Text,"Women's, Reproductive, and Maternal Health",yes,,yes,Sweta,2024,test,False,True
+NCT06629649,Screening and Predictive Modeling,Visual,Ophthalmology and Sensory Health,no,,yes,Sweta,2025,dev,False,True
+NCT06704035,Screening and Predictive Modeling,Structured Clinical Data,"Women's, Reproductive, and Maternal Health",no,,yes,Sweta,2024,dev,False,True
+NCT06016335,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Sweta,2022,test,False,True
+NCT05630170,Image-Based Computer-Guided Analysis,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2023,dev,False,True
+NCT07259746,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,yes,,yes,Sweta,2025,test,False,True
+NCT05615168,Screening and Predictive Modeling,Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2022,test,False,True
+NCT06407323,Image-Based Computer-Guided Analysis,Unclear,Neurological and Mental Health,no,,yes,Sweta,2023,test,False,True
+NCT05584059,Intervention Planning and Optimization,Text,Neurological and Mental Health,no,,yes,Sweta,2022,test,False,True
+NCT07123818,Image-Based Computer-Guided Analysis,Visual,Neurological and Mental Health,no,,yes,Sweta,2025,test,True,False
+NCT05820113,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Sweta,2022,test,False,True
+NCT05182580,Screening and Predictive Modeling,Visual,Ophthalmology and Sensory Health,no,,yes,Sweta,2022,dev,False,True
+NCT07110285,Intervention Planning and Optimization,Structured Clinical Data,"Women's, Reproductive, and Maternal Health",no,,yes,Sweta,2025,test,False,True
+NCT05317390,Screening and Predictive Modeling,Biomarker/Omics Data,Neurological and Mental Health,no,,yes,Sweta,2022,test,False,True
+NCT06791109,Screening and Predictive Modeling,Audio/Speech,"Women's, Reproductive, and Maternal Health",no,,yes,Sweta,2025,dev,True,False
+NCT06217419,"Patient Education, Self-Management, and Remote Care",Audio/Speech,Respiratory Conditions,no,,yes,Sweta,2024,dev,False,True
+NCT05442203,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2022,test,False,True
+NCT06216405,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Sweta,2022,test,False,True
+NCT07076329,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2022,test,False,True
+NCT06416631,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Musculoskeletal Health,no,,yes,Sweta,2024,dev,False,True
+NCT06519123,Image-Based Computer-Guided Analysis,Text,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2024,test,False,True
+NCT06904079,Intervention Planning and Optimization,Behavioral & Interaction Data,Neurological and Mental Health,no,,yes,Sweta,2024,test,False,True
+NCT06871566,Screening and Predictive Modeling,Unclear,Neurological and Mental Health,no,,yes,Sweta,2024,test,False,True
+NCT05531058,"Patient Education, Self-Management, and Remote Care",Behavioral & Interaction Data,Infectious Disease,no,,yes,Sweta,2022,test,False,True
+NCT06253676,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,"Women's, Reproductive, and Maternal Health",no,,yes,Sweta,2024,test,False,True
+NCT06541587,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Cancer,no,,yes,Sweta,2024,test,False,True
+NCT05820347,Screening and Predictive Modeling,Structured Clinical Data,Respiratory Conditions,no,,yes,Sweta,2022,test,False,True
+NCT06645015,Screening and Predictive Modeling,Multimodal,Cancer,no,,yes,Sweta,2025,test,False,True
+NCT06980064,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,False,True
+NCT07037940,Screening and Predictive Modeling,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Sweta,2025,test,False,True
+NCT06142760,"Patient Education, Self-Management, and Remote Care",Visual,Cancer,no,,yes,Sweta,2023,test,False,True
+NCT07236879,"Patient Education, Self-Management, and Remote Care",Visual,Ophthalmology and Sensory Health,no,,yes,Sweta,2024,test,False,True
+NCT06923059,Healthcare Professional Training and Education,Audio/Speech,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2025,test,False,True
+NCT06134180,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,no,,yes,Sweta,2024,dev,False,True
+NCT06507150,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Neurological and Mental Health,no,,yes,Sweta,2024,test,False,True
+NCT06000046,Intervention Planning and Optimization,Visual,Cancer,no,,yes,Sweta,2023,test,False,True
+NCT05799066,"Patient Education, Self-Management, and Remote Care",Multimodal,Ophthalmology and Sensory Health,no,,yes,Sweta,2023,test,False,True
+NCT05337722,"Patient Education, Self-Management, and Remote Care",Behavioral & Interaction Data,"Women's, Reproductive, and Maternal Health",no,,yes,Sweta,2023,test,False,True
+NCT07255586,"Patient Education, Self-Management, and Remote Care",Behavioral & Interaction Data,Ophthalmology and Sensory Health,no,,yes,Sweta,2026,test,False,True
+NCT07123675,Image-Based Computer-Guided Analysis,Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,True,False
+NCT06596330,Intervention Planning and Optimization,Text,Cardiovascular and Metabolic Disease,yes,,yes,Sweta,2025,test,True,False
+NCT06648239,Screening and Predictive Modeling,Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,False,True
+NCT06935253,Image-Based Computer-Guided Analysis,Text,Cardiovascular and Metabolic Disease,yes,,yes,Sweta,2025,test,False,True
+NCT07235657,"Patient Education, Self-Management, and Remote Care",Visual,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,dev,True,False
+NCT06486038,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Sweta,2024,test,False,True
+NCT05557162,Image-Based Computer-Guided Analysis,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2023,test,False,True
+NCT06426420,Intervention Planning and Optimization,Visual,"Women's, Reproductive, and Maternal Health",no,,yes,Sweta,2022,test,False,True
+NCT06512779,Screening and Predictive Modeling,Multimodal,Respiratory Conditions,no,,yes,Sweta,2024,dev,False,True
+NCT05515679,"Patient Education, Self-Management, and Remote Care",Behavioral & Interaction Data,Neurological and Mental Health,no,,yes,Sweta,2022,test,False,True
+NCT05462925,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Sweta,2022,test,False,True
+NCT07160517,"Patient Education, Self-Management, and Remote Care",Behavioral & Interaction Data,Dental and Oral Health,no,,yes,Sweta,2025,test,False,True
+NCT06990906,"Patient Education, Self-Management, and Remote Care",Visual,"Women's, Reproductive, and Maternal Health",no,,yes,Sweta,2025,test,True,False
+NCT05506358,Screening and Predictive Modeling,Visual,Other,no,,yes,Sweta,2022,test,False,True
+NCT06371859,Screening and Predictive Modeling,Visual,"Women's, Reproductive, and Maternal Health",no,,yes,Sweta,2024,test,False,True
+NCT05799690,"Patient Education, Self-Management, and Remote Care",Multimodal,Neurological and Mental Health,no,,yes,Sweta,2023,test,False,True
+NCT05231174,Screening and Predictive Modeling,Text,Cardiovascular and Metabolic Disease,yes,,yes,Sweta,2023,test,False,True
+NCT06292143,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Neurological and Mental Health,no,,yes,Sweta,2025,test,True,False
+NCT06825078,"Patient Education, Self-Management, and Remote Care",Visual,Cancer,yes,,yes,Sweta,2025,test,False,True
+NCT07090408,Screening and Predictive Modeling,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Sweta,2025,test,False,True
+NCT07089615,Healthcare Professional Training and Education,Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Sweta,2025,test,False,True
+NCT06636188,Image-Based Computer-Guided Analysis,Text,Cancer,yes,,yes,Sweta,2024,dev,True,False
+NCT06778486,Screening and Predictive Modeling,Text,Musculoskeletal Health,yes,,yes,Sweta,2025,test,False,True
+NCT06742229,Intervention Planning and Optimization,Visual,"Women's, Reproductive, and Maternal Health",no,,yes,Sweta,2024,test,False,True
+NCT07223853,Screening and Predictive Modeling,Structured Clinical Data,Other,no,,yes,Sweta,2025,test,False,True
+NCT05479890,Intervention Planning and Optimization,Text,Neurological and Mental Health,yes,,yes,Sweta,2023,test,False,True
+NCT07066423,Image-Based Computer-Guided Analysis,Visual,Dental and Oral Health,yes,,yes,Sweta,2023,test,False,True
+NCT06877988,Healthcare Professional Training and Education,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2024,test,False,True
+NCT06824922,"Patient Education, Self-Management, and Remote Care",Behavioral & Interaction Data,"Women's, Reproductive, and Maternal Health",no,,yes,Sweta,2025,test,False,True
+NCT06774612,"Patient Education, Self-Management, and Remote Care",Text,"General Medicine, Healthcare Education & Support",yes,,yes,Sweta,2025,test,False,True
+NCT05323279,Healthcare Professional Training and Education,Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Sweta,2022,dev,False,True
+NCT06603922,Image-Based Computer-Guided Analysis,Structured Clinical Data,Neurological and Mental Health,no,,yes,Sweta,2024,test,False,True
+NCT05979883,Screening and Predictive Modeling,Structured Clinical Data,Cancer,no,,yes,Sweta,2023,test,False,True
+NCT07117266,"Patient Education, Self-Management, and Remote Care",Visual,"General Medicine, Healthcare Education & Support",yes,,yes,Sweta,2025,test,False,True
+NCT04927377,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Human Behavior,no,,yes,Sweta,2022,test,False,True
+NCT05871814,Healthcare Professional Training and Education,Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Sweta,2023,test,False,True
+NCT05595629,"Patient Education, Self-Management, and Remote Care",Multimodal,"Women's, Reproductive, and Maternal Health",no,,yes,Sweta,2022,test,False,True
+NCT07105137,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,no,,yes,Sweta,2025,test,False,True
+NCT07107152,"Patient Education, Self-Management, and Remote Care",Behavioral & Interaction Data,Cancer,yes,,yes,Sweta,2025,test,False,True
+NCT07086547,Screening and Predictive Modeling,Text,Neurological and Mental Health,yes,,yes,Sweta,2025,test,True,False
+NCT07129148,"Patient Education, Self-Management, and Remote Care",Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,False,True
+NCT07208019,Screening and Predictive Modeling,Structured Clinical Data,Neurological and Mental Health,no,,yes,Sweta,2025,test,False,True
+NCT06636604,"Patient Education, Self-Management, and Remote Care",Visual,Neurological and Mental Health,no,,yes,Sweta,2022,test,False,True
+NCT06887699,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,False,True
+NCT05885334,Intervention Planning and Optimization,Behavioral & Interaction Data,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2024,dev,False,True
+NCT07069998,Intervention Planning and Optimization,Visual,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,dev,False,True
+NCT05718193,"Patient Education, Self-Management, and Remote Care",Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Sweta,2022,dev,False,True
+NCT06173752,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Sweta,2024,test,False,True
+NCT06276049,"Patient Education, Self-Management, and Remote Care",Text,"General Medicine, Healthcare Education & Support",yes,,yes,Sweta,2023,test,False,True
+NCT07188506,Screening and Predictive Modeling,Structured Clinical Data,Neurological and Mental Health,no,,yes,Sweta,2025,test,False,True
+NCT06965439,Intervention Planning and Optimization,Text,Neurological and Mental Health,yes,,yes,Sweta,2025,test,False,True
+NCT06157944,Screening and Predictive Modeling,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Sweta,2023,test,False,True
+NCT06578975,Screening and Predictive Modeling,Structured Clinical Data,Cancer,no,,yes,Sweta,2024,dev,False,True
+NCT06812234,"Patient Education, Self-Management, and Remote Care",Text,"General Medicine, Healthcare Education & Support",yes,,yes,Sweta,2024,test,False,True
+NCT06117332,Image-Based Computer-Guided Analysis,Multimodal,Ophthalmology and Sensory Health,no,,yes,Sweta,2023,test,False,True
+NCT06842147,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,dev,True,False
+NCT06715384,Intervention Planning and Optimization,Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Sweta,2024,test,False,True
+NCT07019116,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2025,test,False,True
+NCT06114199,"Patient Education, Self-Management, and Remote Care",Text,"Women's, Reproductive, and Maternal Health",no,,yes,Sweta,2024,test,False,True
+NCT05497258,Screening and Predictive Modeling,Structured Clinical Data,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2022,test,False,True
+NCT07061132,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,yes,,yes,Sweta,2025,test,False,True
+NCT07148687,Screening and Predictive Modeling,Text,Musculoskeletal Health,yes,,yes,Sweta,2025,test,False,True
+NCT06798649,Intervention Planning and Optimization,Multimodal,"Women's, Reproductive, and Maternal Health",no,,yes,Sweta,2026,dev,True,False
+NCT06334458,Screening and Predictive Modeling,Multimodal,Cancer,no,,yes,Sweta,2023,test,False,True
+NCT06240897,Screening and Predictive Modeling,Behavioral & Interaction Data,Neurological and Mental Health,no,,yes,Sweta,2025,test,False,True
+NCT06767371,"Patient Education, Self-Management, and Remote Care",Visual,Dental and Oral Health,no,,yes,Sweta,2024,test,False,True
+NCT07257718,Healthcare Professional Training and Education,Multimodal,Cancer,no,,yes,Sweta,2026,dev,True,False
+NCT06762210,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Neurological and Mental Health,no,,yes,Sweta,2025,test,False,True
+NCT05127460,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2022,test,False,True
+NCT07023510,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,False,True
+NCT05727813,Healthcare Professional Training and Education,Visual,Cancer,no,,yes,Sweta,2022,dev,False,True
+NCT05409391,Screening and Predictive Modeling,Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2022,test,False,True
+NCT06806943,Intervention Planning and Optimization,Multimodal,Neurological and Mental Health,no,,yes,Sweta,2024,test,False,True
+NCT07205276,Intervention Planning and Optimization,Visual,Cancer,no,no,yes,Sweta,2025,dev,False,True
+NCT05635760,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Speech and Communication,no,,yes,Sweta,2022,test,False,True
+NCT06939803,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,False,True
+NCT07229300,Intervention Planning and Optimization,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,False,True
+NCT06918444,"Patient Education, Self-Management, and Remote Care",Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,False,True
+NCT05340738,"Patient Education, Self-Management, and Remote Care",Audio/Speech,Neurological and Mental Health,no,,yes,Sweta,2023,test,False,True
+NCT06535464,Intervention Planning and Optimization,Multimodal,Cancer,no,,yes,Sweta,2022,test,False,True
+NCT05395364,Healthcare Professional Training and Education,Behavioral & Interaction Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2022,test,False,True
+NCT06011187,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Other,no,,yes,Sweta,2024,test,False,True
+NCT06350201,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Neurological and Mental Health,no,,yes,Sweta,2024,test,False,True
+NCT06286865,Clinical Workflow and Operations Support,Structured Clinical Data,Gastrointestinal and Hepatic Disorders,no,,yes,Sweta,2023,test,False,True
+NCT06878911,Healthcare Professional Training and Education,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2025,test,False,True
+NCT06199193,"Patient Education, Self-Management, and Remote Care",Multimodal,Neurological and Mental Health,no,,yes,Sweta,2024,test,False,True
+NCT05968157,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Sweta,2024,test,False,True
+NCT06883812,"Patient Education, Self-Management, and Remote Care",Behavioral & Interaction Data,Cardiovascular and Metabolic Disease,yes,,yes,Sweta,2025,test,True,False
+NCT06799793,"Patient Education, Self-Management, and Remote Care",Visual,Cancer,no,,yes,Sweta,2024,test,False,True
+NCT06920602,Screening and Predictive Modeling,Text,Neurological and Mental Health,no,,yes,Sweta,2025,dev,False,True
+NCT05809232,Screening and Predictive Modeling,Structured Clinical Data,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2023,dev,False,True
+NCT06626087,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Sweta,2023,test,False,True
+NCT05286034,"Patient Education, Self-Management, and Remote Care",Text,Cancer,no,,yes,Sweta,2025,test,False,True
+NCT07021599,Intervention Planning and Optimization,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,dev,False,True
+NCT06607822,Screening and Predictive Modeling,Text,Ophthalmology and Sensory Health,yes,,yes,Sweta,2024,test,False,True
+NCT05137392,"Patient Education, Self-Management, and Remote Care",Behavioral & Interaction Data,Dental and Oral Health,no,,yes,Sweta,2022,test,False,True
+NCT05796609,Screening and Predictive Modeling,Behavioral & Interaction Data,Other,no,,yes,Sweta,2023,test,False,True
+NCT07287709,"Patient Education, Self-Management, and Remote Care",Visual,Dental and Oral Health,no,,yes,Sweta,2025,test,False,True
+NCT06175169,"Patient Education, Self-Management, and Remote Care",Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Sweta,2023,test,False,True
+NCT07243665,Screening and Predictive Modeling,Visual,Ophthalmology and Sensory Health,no,,yes,Sweta,2025,test,False,True
+NCT07111481,Screening and Predictive Modeling,Behavioral & Interaction Data,Neurological and Mental Health,no,,yes,Sweta,2025,test,True,False
+NCT07282184,Intervention Planning and Optimization,Multimodal,Cancer,no,,yes,Sweta,2025,test,False,True
+NCT07216859,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Gastrointestinal and Hepatic Disorders,no,,yes,Sweta,2026,test,False,True
+NCT07220668,Intervention Planning and Optimization,Physiological Signals & Sensor Data,Musculoskeletal Health,no,,yes,Sweta,2026,test,False,True
+NCT05236790,"Patient Education, Self-Management, and Remote Care",Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Sweta,2022,test,False,True
+NCT04655924,Screening and Predictive Modeling,Unclear,Neurological and Mental Health,no,,yes,Sweta,2022,test,False,True
+NCT05141773,Screening and Predictive Modeling,Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Sweta,2022,test,False,True
+NCT05558605,Intervention Planning and Optimization,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2023,test,False,True
+NCT06905782,Screening and Predictive Modeling,Text,Cancer,yes,,yes,Sweta,2025,test,False,True
+NCT06931210,Screening and Predictive Modeling,Biomarker/Omics Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,False,True
+NCT07110259,"Patient Education, Self-Management, and Remote Care",Visual,Cancer,no,,yes,Sweta,2025,test,False,True
+NCT06949462,Healthcare Professional Training and Education,Text,Cardiovascular and Metabolic Disease,yes,,yes,Sweta,2025,dev,False,True
+NCT06353542,"Patient Education, Self-Management, and Remote Care",Visual,Ophthalmology and Sensory Health,no,,yes,Sweta,2024,test,False,True
+NCT06634654,"Patient Education, Self-Management, and Remote Care",Multimodal,Musculoskeletal Health,no,,yes,Sweta,2024,test,False,True
+NCT06385405,"Patient Education, Self-Management, and Remote Care",Multimodal,Neurological and Mental Health,no,,yes,Sweta,2024,test,False,True
+NCT06459479,Healthcare Professional Training and Education,Text,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2025,test,False,True
+NCT06281938,Image-Based Computer-Guided Analysis,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2026,test,False,True
+NCT06295497,Healthcare Professional Training and Education,Multimodal,Cancer,no,,yes,Sweta,2024,test,True,False
+NCT06701968,Image-Based Computer-Guided Analysis,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,False,True
+NCT07209943,Intervention Planning and Optimization,Text,Neurological and Mental Health,yes,yes,yes,Sweta,2025,test,False,True
+NCT04948268,"Patient Education, Self-Management, and Remote Care",Behavioral & Interaction Data,Neurological and Mental Health,no,,yes,Sweta,2023,test,False,True
+NCT07217548,"Patient Education, Self-Management, and Remote Care",Behavioral & Interaction Data,Other,no,,yes,Sweta,2025,test,False,True
+NCT06685497,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Cancer,no,,yes,Sweta,2024,test,False,True
+NCT07140107,Intervention Planning and Optimization,Text,Cancer,yes,,yes,Sweta,2025,test,False,True
+NCT06579547,Image-Based Computer-Guided Analysis,Visual,Musculoskeletal Health,no,,yes,Sweta,2024,test,False,True
+NCT06242938,Screening and Predictive Modeling,Structured Clinical Data,Neurological and Mental Health,no,,yes,Sweta,2024,test,False,True
+NCT05512793,"Patient Education, Self-Management, and Remote Care",Visual,Cancer,no,,yes,Sweta,2023,test,False,True
+NCT06552247,Intervention Planning and Optimization,Visual,Ophthalmology and Sensory Health,no,,yes,Sweta,2024,test,False,True
+NCT05496855,Unclear,Multimodal,Rheumatological and Autoimmune Disorders,no,,yes,Sweta,2022,test,False,True
+NCT06670287,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2025,test,False,True
+NCT06778148,Healthcare Professional Training and Education,Audio/Speech,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2025,dev,False,True
+NCT06637293,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,False,True
+NCT06834906,Healthcare Professional Training and Education,Visual,Ophthalmology and Sensory Health,no,,yes,Sweta,2025,dev,False,True
+NCT06957015,Healthcare Professional Training and Education,Visual,Cancer,no,,yes,Sweta,2025,test,False,True
+NCT07252193,Image-Based Computer-Guided Analysis,Text,Cardiovascular and Metabolic Disease,yes,,yes,Sweta,2025,dev,False,True
+NCT05195385,Intervention Planning and Optimization,Visual,Cancer,no,,yes,Sweta,2022,test,False,True
+NCT07079787,Screening and Predictive Modeling,Structured Clinical Data,Neurological and Mental Health,no,,yes,Sweta,2025,dev,False,True
+NCT06276478,Healthcare Professional Training and Education,Visual,"General Medicine, Healthcare Education & Support",yes,,yes,Sweta,2024,test,False,True
+NCT06972043,Intervention Planning and Optimization,Behavioral & Interaction Data,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2025,test,False,True
+NCT06186635,Intervention Planning and Optimization,Visual,Human Behavior,no,,yes,Sweta,2024,test,False,True
+NCT06808555,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Sweta,2025,dev,False,True
+NCT06059378,"Patient Education, Self-Management, and Remote Care",Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Sweta,2023,dev,False,True
+NCT05184725,Image-Based Computer-Guided Analysis,Structured Clinical Data,Cancer,no,,yes,Sweta,2022,test,False,True
+NCT06783049,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Sweta,2025,dev,False,True
+NCT05509049,Intervention Planning and Optimization,Text,Human Behavior,no,,yes,Sweta,2022,test,False,True
+NCT05483829,Intervention Planning and Optimization,Text,Infectious Disease,no,,yes,Selen,2022,test,False,True
+NCT06362629,Image-Based Computer-Guided Analysis,Visual,Other,no,,yes,Selen,2024,test,False,True
+NCT06047509,"Patient Education, Self-Management, and Remote Care",Visual,Cancer,no,,yes,Selen,2023,test,False,True
+NCT06786741,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,no,,yes,Selen,2024,test,False,True
+NCT05569876,Intervention Planning and Optimization,Audio/Speech,Cardiovascular and Metabolic Disease,no,,yes,Selen,2022,test,False,True
+NCT07125300,Intervention Planning and Optimization,Visual,Cancer,no,,yes,Selen,2023,test,False,True
+NCT05396807,"Patient Education, Self-Management, and Remote Care",Multimodal,Cancer,no,,yes,Selen,2023,dev,False,True
+NCT06485804,Intervention Planning and Optimization,Text,Musculoskeletal Health,no,,yes,Selen,2024,test,False,True
+NCT06713226,Intervention Planning and Optimization,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Selen,2025,test,False,True
+NCT07232914,Screening and Predictive Modeling,Visual,Other,no,,yes,Selen,2025,test,False,True
+NCT05963802,Image-Based Computer-Guided Analysis,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Selen,2023,dev,False,True
+NCT07020169,Intervention Planning and Optimization,Visual,Cancer,no,,yes,Selen,2025,test,False,True
+NCT06364670,Image-Based Computer-Guided Analysis,Visual,Ophthalmology and Sensory Health,no,,yes,Selen,2024,test,False,True
+NCT06888986,"Patient Education, Self-Management, and Remote Care",Visual,Neurological and Mental Health,no,,yes,Selen,2024,test,False,True
+NCT05813080,Image-Based Computer-Guided Analysis,Multimodal,Neurological and Mental Health,no,,yes,Manvi,2023,test,False,True
+NCT06475703,Healthcare Professional Training and Education,Visual,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2024,test,False,True
+NCT06978283,Intervention Planning and Optimization,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Manvi,2025,test,False,True
+NCT06319300,Intervention Planning and Optimization,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2024,test,True,False
+NCT05896709,Screening and Predictive Modeling,Visual,"Women's, Reproductive, and Maternal Health",no,,yes,Manvi,2023,test,False,True
+NCT07124598,Image-Based Computer-Guided Analysis,Structured Clinical Data,Neurological and Mental Health,no,,yes,Manvi,2025,test,False,True
+NCT07251114,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Manvi,2025,test,False,True
+NCT05611164,Screening and Predictive Modeling,Visual,"Women's, Reproductive, and Maternal Health",no,,yes,Manvi,2022,dev,False,True
+NCT06622967,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Manvi,2024,test,False,True
+NCT06542224,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Manvi,2024,test,False,True
+NCT07022769,Intervention Planning and Optimization,Text,Musculoskeletal Health,yes,,yes,Manvi,2025,test,False,True
+NCT05035511,"Patient Education, Self-Management, and Remote Care",Multimodal,Neurological and Mental Health,no,,yes,Manvi,2022,dev,False,True
+NCT06983236,"Patient Education, Self-Management, and Remote Care",Multimodal,"General Medicine, Healthcare Education & Support",no,,yes,Manvi,2025,test,False,True
+NCT05872516,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2022,test,False,True
+NCT06455111,Screening and Predictive Modeling,Visual,Human Behavior,no,,yes,Manvi,2024,test,False,True
+NCT06026098,"Patient Education, Self-Management, and Remote Care",Text,Cancer,no,,yes,Manvi,2026,test,False,True
+NCT06863792,Screening and Predictive Modeling,Multimodal,"General Medicine, Healthcare Education & Support",yes,,yes,Manvi,2025,test,False,True
+NCT06273332,Intervention Planning and Optimization,Multimodal,"General Medicine, Healthcare Education & Support",no,,yes,Manvi,2023,test,False,True
+NCT06404164,Intervention Planning and Optimization,Visual,Respiratory Conditions,no,,yes,Manvi,2022,dev,False,True
+NCT05568992,"Patient Education, Self-Management, and Remote Care",Visual,Other,no,,yes,Manvi,2022,test,False,True
+NCT07226934,Screening and Predictive Modeling,Text,Cancer,yes,,yes,Manvi,2025,test,False,True
+NCT07287111,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Manvi,2025,test,False,True
+NCT06017557,"Patient Education, Self-Management, and Remote Care",Visual,Cancer,no,,yes,Manvi,2025,test,False,True
+NCT07136727,Image-Based Computer-Guided Analysis,Multimodal,Cancer,no,,yes,Manvi,2025,test,False,True
+NCT06894888,Intervention Planning and Optimization,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Manvi,2024,dev,False,True
+NCT07254026,Healthcare Professional Training and Education,Text,Respiratory Conditions,no,,yes,Manvi,2025,test,False,True
+NCT07077343,Image-Based Computer-Guided Analysis,Multimodal,Neurological and Mental Health,no,,yes,Manvi,2025,test,False,True
+NCT05118594,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,no,,yes,Manvi,2026,test,False,True
+NCT07264712,Intervention Planning and Optimization,Text,Musculoskeletal Health,no,,yes,Manvi,2025,test,False,True
+NCT07040501,"Patient Education, Self-Management, and Remote Care",Text,Cancer,yes,,yes,Manvi,2025,test,False,True
+NCT07037563,Healthcare Professional Training and Education,Text,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2025,test,False,True
+NCT06520852,Intervention Planning and Optimization,Multimodal,"General Medicine, Healthcare Education & Support",no,,yes,Manvi,2024,test,False,True
+NCT06155643,Intervention Planning and Optimization,Audio/Speech,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2023,test,False,True
+NCT06810076,"Patient Education, Self-Management, and Remote Care",Visual,Neurological and Mental Health,no,,yes,Manvi,2025,dev,False,True
+NCT06858371,Intervention Planning and Optimization,Structured Clinical Data,Neurological and Mental Health,no,,yes,Manvi,2025,test,False,True
+NCT06597487,Image-Based Computer-Guided Analysis,Visual,Dental and Oral Health,no,,yes,Manvi,2024,test,False,True
+NCT05464017,Screening and Predictive Modeling,Text,Other,no,,yes,Manvi,2024,test,True,False
+NCT06968325,Screening and Predictive Modeling,Visual,Dental and Oral Health,no,,yes,Manvi,2025,test,False,True
+NCT05452993,"Patient Education, Self-Management, and Remote Care",Visual,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2022,dev,False,True
+NCT05775133,Screening and Predictive Modeling,Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Manvi,2023,test,False,True
+NCT06068387,Intervention Planning and Optimization,Structured Clinical Data,Cancer,no,,yes,Manvi,2023,test,False,True
+NCT06514248,Screening and Predictive Modeling,Multimodal,Cancer,no,,yes,Manvi,2023,test,False,True
+NCT06677840,Intervention Planning and Optimization,Multimodal,Neurological and Mental Health,no,,yes,Manvi,2024,test,True,False
+NCT05963191,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Manvi,2024,test,False,True
+NCT06298474,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,no,,yes,Manvi,2025,test,False,True
+NCT06225518,Healthcare Professional Training and Education,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2024,test,False,True
+NCT07176520,Image-Based Computer-Guided Analysis,Physiological Signals & Sensor Data,Musculoskeletal Health,no,,yes,Manvi,2025,test,False,True
+NCT05196269,Intervention Planning and Optimization,Multimodal,Cancer,no,,yes,Manvi,2023,test,False,True
+NCT07141433,"Patient Education, Self-Management, and Remote Care",Multimodal,"General Medicine, Healthcare Education & Support",yes,,yes,Manvi,2024,test,False,True
+NCT06985693,"Patient Education, Self-Management, and Remote Care",Visual,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2025,test,False,True
+NCT03833804,Screening and Predictive Modeling,Structured Clinical Data,Neurological and Mental Health,no,,yes,Manvi,2022,test,False,True
+NCT07154407,Healthcare Professional Training and Education,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Manvi,2025,test,False,True
+NCT06013137,Screening and Predictive Modeling,Text,Neurological and Mental Health,no,,yes,Manvi,2024,test,False,True
+NCT06703112,Intervention Planning and Optimization,Multimodal,Cancer,no,,yes,Manvi,2025,test,False,True
+NCT05537792,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,Musculoskeletal Health,no,,yes,Manvi,2023,test,False,True
+NCT05118009,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2022,test,False,True
+NCT06735807,Intervention Planning and Optimization,Text,Neurological and Mental Health,yes,,yes,Manvi,2024,dev,False,True
+NCT05220345,"Patient Education, Self-Management, and Remote Care",Multimodal,Gastrointestinal and Hepatic Disorders,no,,yes,Manvi,2022,test,False,True
+NCT07171554,Image-Based Computer-Guided Analysis,Structured Clinical Data,Cancer,no,,yes,Manvi,2025,test,False,True
+NCT07265154,Healthcare Professional Training and Education,Multimodal,Musculoskeletal Health,no,,yes,Manvi,2025,test,True,False
+NCT07167056,"Patient Education, Self-Management, and Remote Care",Multimodal,Cancer,no,,yes,Manvi,2025,test,False,True
+NCT07172113,"Patient Education, Self-Management, and Remote Care",Multimodal,Neurological and Mental Health,no,,yes,Manvi,2025,test,False,True
+NCT07153783,"Patient Education, Self-Management, and Remote Care",Multimodal,Cancer,no,,yes,Manvi,2025,test,False,True
+NCT05968729,Screening and Predictive Modeling,Multimodal,Musculoskeletal Health,no,,yes,Manvi,2022,test,False,True
+NCT06686251,Screening and Predictive Modeling,Visual,Respiratory Conditions,no,,yes,Manvi,2025,test,False,True
+NCT06691256,"Patient Education, Self-Management, and Remote Care",Multimodal,Neurological and Mental Health,no,,yes,Manvi,2024,test,False,True
+NCT05782283,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,Gastrointestinal and Hepatic Disorders,no,,yes,Manvi,2023,test,False,True
+NCT06164002,"Patient Education, Self-Management, and Remote Care",Multimodal,Musculoskeletal Health,no,,yes,Manvi,2023,test,False,True
+NCT05960188,Screening and Predictive Modeling,Visual,Cancer,yes,,yes,Manvi,2023,test,False,True
+NCT06724627,"Patient Education, Self-Management, and Remote Care",Visual,Other,no,,yes,Manvi,2024,test,False,True
+NCT06540196,"Patient Education, Self-Management, and Remote Care",Multimodal,Cancer,no,,yes,Manvi,2025,test,False,True
+NCT06398639,"Patient Education, Self-Management, and Remote Care",Multimodal,Cancer,no,,yes,Manvi,2024,test,False,True
+NCT06553911,Intervention Planning and Optimization,Multimodal,Respiratory Conditions,no,,yes,Manvi,2022,test,False,True
+NCT05530681,Screening and Predictive Modeling,Visual,"Women's, Reproductive, and Maternal Health",no,,yes,Manvi,2022,test,False,True
+NCT07246811,Image-Based Computer-Guided Analysis,Text,Rheumatological and Autoimmune Disorders,no,,yes,Manvi,2025,test,False,True
+NCT06904209,Screening and Predictive Modeling,Multimodal,Gastrointestinal and Hepatic Disorders,no,,yes,Manvi,2026,test,False,True
+NCT07256457,"Patient Education, Self-Management, and Remote Care",Multimodal,Cancer,no,,yes,Manvi,2026,test,False,True
+NCT06845644,Image-Based Computer-Guided Analysis,Multimodal,Neurological and Mental Health,no,,yes,Manvi,2025,test,False,True
+NCT07145996,Intervention Planning and Optimization,Multimodal,Musculoskeletal Health,no,,yes,Manvi,2025,test,False,True
+NCT06235788,"Patient Education, Self-Management, and Remote Care",Multimodal,"General Medicine, Healthcare Education & Support",no,,yes,Manvi,2024,test,False,True
+NCT05275556,"Patient Education, Self-Management, and Remote Care",Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Manvi,2022,test,False,True
+NCT07095751,Intervention Planning and Optimization,Visual,Cancer,no,,yes,Manvi,2025,test,False,True
+NCT06920862,Healthcare Professional Training and Education,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2025,test,False,True
+NCT07184320,Screening and Predictive Modeling,Visual,Dental and Oral Health,no,,yes,Manvi,2025,dev,True,False
+NCT06256705,"Patient Education, Self-Management, and Remote Care",Visual,Cancer,no,,yes,Manvi,2024,test,False,True
+NCT07163754,Intervention Planning and Optimization,Multimodal,"Women's, Reproductive, and Maternal Health",no,,yes,Manvi,2025,test,False,True
+NCT07169461,Intervention Planning and Optimization,Visual,Ophthalmology and Sensory Health,no,,yes,Manvi,2025,test,False,True
+NCT06755060,Screening and Predictive Modeling,Multimodal,Ophthalmology and Sensory Health,no,,yes,Manvi,2024,dev,False,True
+NCT07056998,Intervention Planning and Optimization,Multimodal,Dental and Oral Health,no,,yes,Manvi,2025,test,False,True
+NCT06462989,"Patient Education, Self-Management, and Remote Care",Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2025,test,True,False
+NCT05863208,"Patient Education, Self-Management, and Remote Care",Visual,Cancer,no,,yes,Manvi,2023,test,False,True
+NCT05735171,Intervention Planning and Optimization,Multimodal,Cancer,no,,yes,Manvi,2023,test,True,False
+NCT07222644,Healthcare Professional Training and Education,Text,Speech and Communication,yes,,yes,Manvi,2025,test,False,True
+NCT06617468,"Patient Education, Self-Management, and Remote Care",Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Manvi,2024,test,False,True
+NCT06299449,"Patient Education, Self-Management, and Remote Care",Visual,Dental and Oral Health,no,,yes,Manvi,2024,test,False,True
+NCT06711458,Screening and Predictive Modeling,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Manvi,2025,test,False,True
+NCT06047717,Intervention Planning and Optimization,Visual,Neurological and Mental Health,no,,yes,Manvi,2023,test,False,True
+NCT06438406,Screening and Predictive Modeling,Multimodal,Musculoskeletal Health,no,,yes,Manvi,2023,dev,False,True
+NCT07152847,Screening and Predictive Modeling,Multimodal,Human Behavior,no,,yes,Manvi,2026,test,False,True
+NCT06626178,Screening and Predictive Modeling,Multimodal,Cancer,no,,yes,Manvi,2024,test,False,True
+NCT06622616,"Patient Education, Self-Management, and Remote Care",Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2025,test,False,True
+NCT06964412,Screening and Predictive Modeling,Multimodal,Cancer,no,,yes,Manvi,2025,test,False,True
+NCT07131709,Screening and Predictive Modeling,Multimodal,"General Medicine, Healthcare Education & Support",yes,,yes,Manvi,2025,dev,False,True
+NCT05637814,Intervention Planning and Optimization,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2023,dev,False,True
+NCT06274567,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Manvi,2024,dev,False,True
+NCT06712160,"Patient Education, Self-Management, and Remote Care",Multimodal,Dental and Oral Health,no,,yes,Manvi,2023,test,True,False
+NCT06762613,Screening and Predictive Modeling,Multimodal,Respiratory Conditions,yes,,yes,Manvi,2025,dev,False,True
+NCT06270459,Image-Based Computer-Guided Analysis,Multimodal,Neurological and Mental Health,no,,yes,Manvi,2024,test,False,True
+NCT05244278,Screening and Predictive Modeling,Multimodal,"General Medicine, Healthcare Education & Support",no,,yes,Manvi,2023,test,False,True
+NCT07190066,Healthcare Professional Training and Education,Multimodal,Cancer,no,,yes,Manvi,2025,test,False,True
+NCT05407857,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Manvi,2022,test,False,True
+NCT07057219,"Patient Education, Self-Management, and Remote Care",Multimodal,Musculoskeletal Health,no,,yes,Manvi,2025,test,False,True
+NCT07212530,"Patient Education, Self-Management, and Remote Care",Multimodal,Respiratory Conditions,no,,yes,Manvi,2025,dev,False,True
+NCT06727877,Screening and Predictive Modeling,Biomarker/Omics Data,Gastrointestinal and Hepatic Disorders,no,,yes,Manvi,2025,test,False,True
+NCT07141420,Screening and Predictive Modeling,Text,Neurological and Mental Health,yes,,yes,Manvi,2025,test,False,True
+NCT06799962,"Patient Education, Self-Management, and Remote Care",Multimodal,Neurological and Mental Health,no,,yes,Manvi,2025,test,False,True
+NCT06815562,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,no,,yes,Manvi,2025,test,False,True
+NCT06974188,"Patient Education, Self-Management, and Remote Care",Multimodal,"Women's, Reproductive, and Maternal Health",no,,yes,Manvi,2025,dev,False,True
+NCT06528223,"Patient Education, Self-Management, and Remote Care",Multimodal,Cancer,no,,yes,Manvi,2024,test,False,True
+NCT06467903,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2024,test,False,True
+NCT06625697,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Manvi,2024,test,False,True
+NCT06362291,"Patient Education, Self-Management, and Remote Care",Multimodal,Cancer,no,,yes,Manvi,2023,dev,False,True
+NCT05959746,Healthcare Professional Training and Education,Visual,Neurological and Mental Health,no,,yes,Manvi,2023,test,False,True
+NCT06742346,Screening and Predictive Modeling,Text,Human Behavior,yes,,yes,Manvi,2024,test,False,True
+NCT06576570,"Patient Education, Self-Management, and Remote Care",Multimodal,Musculoskeletal Health,no,,yes,Manvi,2024,test,False,True
+NCT07105397,Screening and Predictive Modeling,Text,Neurological and Mental Health,yes,,yes,Manvi,2026,test,True,False
+NCT05791396,Screening and Predictive Modeling,Multimodal,Gastrointestinal and Hepatic Disorders,no,,yes,Manvi,2024,test,False,True
+NCT07187453,"Patient Education, Self-Management, and Remote Care",Multimodal,Dental and Oral Health,no,,yes,Manvi,2025,test,False,True
+NCT06712095,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Manvi,2024,test,False,True
+NCT06743295,"Patient Education, Self-Management, and Remote Care",Audio/Speech,Ophthalmology and Sensory Health,no,,yes,Manvi,2025,test,False,True
+NCT05437237,"Patient Education, Self-Management, and Remote Care",Multimodal,Neurological and Mental Health,no,,yes,Manvi,2022,dev,False,True
+NCT07273890,"Patient Education, Self-Management, and Remote Care",Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Manvi,2025,test,False,True
+NCT06360523,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Manvi,2024,dev,False,True
+NCT06688396,"Patient Education, Self-Management, and Remote Care",Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2024,test,False,True
+NCT06931496,Healthcare Professional Training and Education,Multimodal,Cancer,no,,yes,Manvi,2025,test,False,True
+NCT06988579,Screening and Predictive Modeling,Multimodal,Cancer,no,,yes,Manvi,2024,dev,False,True
+NCT06898203,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Manvi,2025,test,True,False
+NCT06828679,Image-Based Computer-Guided Analysis,Multimodal,Neurological and Mental Health,no,,yes,Manvi,2025,test,False,True
+NCT06613503,"Patient Education, Self-Management, and Remote Care",Multimodal,Infectious Disease,no,,yes,Manvi,2024,test,False,True
+NCT06630663,"Patient Education, Self-Management, and Remote Care",Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2025,test,False,True
+NCT05746247,"Patient Education, Self-Management, and Remote Care",Text,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2022,test,False,True
+NCT06418516,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Manvi,2024,test,False,True
+NCT06790108,Screening and Predictive Modeling,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Manvi,2025,test,False,True
+NCT06305364,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Manvi,2023,test,False,True
+NCT05181449,Healthcare Professional Training and Education,Text,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2022,test,False,True
+NCT06657417,Screening and Predictive Modeling,Visual,Respiratory Conditions,no,,yes,Manvi,2024,test,False,True
+NCT06065917,"Patient Education, Self-Management, and Remote Care",Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2024,dev,False,True
+NCT04699864,Screening and Predictive Modeling,Visual,Ophthalmology and Sensory Health,no,,yes,Manvi,2024,test,False,True
+NCT06092138,"Patient Education, Self-Management, and Remote Care",Multimodal,Musculoskeletal Health,no,,yes,Manvi,2023,test,False,True
+NCT05800132,"Patient Education, Self-Management, and Remote Care",Visual,Cancer,no,,yes,Manvi,2023,test,False,True
+NCT06823765,Intervention Planning and Optimization,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Manvi,2025,test,False,True
+NCT07079189,"Patient Education, Self-Management, and Remote Care",Text,Cardiovascular and Metabolic Disease,yes,,yes,Manvi,2025,test,False,True
+NCT07286591,Intervention Planning and Optimization,Multimodal,"Women's, Reproductive, and Maternal Health",no,,yes,Manvi,2025,test,True,False
+NCT05533190,Screening and Predictive Modeling,Text,Neurological and Mental Health,no,,yes,Manvi,2022,test,False,True
+NCT06388317,Intervention Planning and Optimization,Multimodal,Neurological and Mental Health,no,,yes,Manvi,2023,dev,False,True
+NCT06382636,Intervention Planning and Optimization,Text,"Women's, Reproductive, and Maternal Health",no,,yes,Manvi,2024,test,False,True
+NCT06441292,Screening and Predictive Modeling,Multimodal,Cancer,no,,yes,Manvi,2024,test,False,True
+NCT06776354,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,yes,,yes,Manvi,2024,test,False,True
+NCT06511505,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2024,dev,True,False
+NCT05378854,Screening and Predictive Modeling,Multimodal,Cancer,no,,yes,Manvi,2022,test,False,True
+NCT05987670,Screening and Predictive Modeling,Multimodal,Cancer,no,,yes,Manvi,2023,test,False,True
+NCT06871072,"Patient Education, Self-Management, and Remote Care",Multimodal,Neurological and Mental Health,no,,yes,Manvi,2025,test,False,True
+NCT06886295,Intervention Planning and Optimization,Physiological Signals & Sensor Data,Musculoskeletal Health,no,,yes,Manvi,2025,test,False,True
+NCT07146802,Intervention Planning and Optimization,Multimodal,Neurological and Mental Health,no,,yes,Manvi,2025,test,False,True
+NCT07209553,"Patient Education, Self-Management, and Remote Care",Text,Musculoskeletal Health,no,,yes,Manvi,2025,test,False,True
+NCT07136272,Screening and Predictive Modeling,Multimodal,Respiratory Conditions,no,,yes,Manvi,2025,test,False,True
+NCT06534164,"Patient Education, Self-Management, and Remote Care",Multimodal,Ophthalmology and Sensory Health,no,,yes,Manvi,2025,test,False,True
+NCT05388357,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,no,,yes,Manvi,2022,dev,False,True
+NCT06276881,Intervention Planning and Optimization,Visual,Neurological and Mental Health,no,,yes,Manvi,2022,test,False,True
+NCT06618092,Clinical Workflow and Operations Support,Multimodal,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2024,test,False,True
+NCT05689073,"Patient Education, Self-Management, and Remote Care",Text,Infectious Disease,no,,yes,Irem,2023,test,False,True
+NCT06340945,Screening and Predictive Modeling,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT07217236,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT06540001,Image-Based Computer-Guided Analysis,Multimodal,Ophthalmology and Sensory Health,no,,yes,Irem,2024,test,False,True
+NCT05871372,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Irem,2023,test,False,True
+NCT06940544,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Irem,2023,test,False,True
+NCT06566534,"Patient Education, Self-Management, and Remote Care",Text,Infectious Disease,no,,yes,Irem,2024,test,False,True
+NCT06792292,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Irem,2025,test,False,True
+NCT06857344,Clinical Workflow and Operations Support,Structured Clinical Data,Gastrointestinal and Hepatic Disorders,no,,yes,Irem,2025,test,False,True
+NCT06566014,Healthcare Professional Training and Education,Visual,Musculoskeletal Health,no,,yes,Irem,2024,test,False,True
+NCT06771830,Clinical Workflow and Operations Support,Structured Clinical Data,Infectious Disease,no,,yes,Irem,2025,test,False,True
+NCT06195033,Intervention Planning and Optimization,Structured Clinical Data,Musculoskeletal Health,no,,yes,Irem,2024,dev,False,True
+NCT06605898,Screening and Predictive Modeling,Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,dev,False,True
+NCT06531343,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Irem,2024,dev,False,True
+NCT07187050,Clinical Workflow and Operations Support,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2025,test,False,True
+NCT06879210,Intervention Planning and Optimization,Audio/Speech,Rheumatological and Autoimmune Disorders,no,,yes,Irem,2023,test,False,True
+NCT07132320,Healthcare Professional Training and Education,Multimodal,"General Medicine, Healthcare Education & Support",no,,yes,Irem,2024,test,False,True
+NCT04116723,Intervention Planning and Optimization,Structured Clinical Data,Musculoskeletal Health,no,,yes,Irem,2022,test,False,True
+NCT05923359,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT07220304,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT05436249,Screening and Predictive Modeling,Visual,Neurological and Mental Health,no,,yes,Irem,2022,test,False,True
+NCT05725525,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Human Behavior,no,,yes,Irem,2023,dev,False,True
+NCT06574438,Healthcare Professional Training and Education,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2024,test,False,True
+NCT06970158,Intervention Planning and Optimization,Visual,Other,no,,yes,Irem,2023,test,False,True
+NCT06862778,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT07122843,"Patient Education, Self-Management, and Remote Care",Audio/Speech,Neurological and Mental Health,yes,,yes,Irem,2025,test,False,True
+NCT06735001,Screening and Predictive Modeling,Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT06392737,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Irem,2024,test,False,True
+NCT06748170,Healthcare Professional Training and Education,Text,Rheumatological and Autoimmune Disorders,yes,,yes,Irem,2025,test,False,True
+NCT06725901,Screening and Predictive Modeling,Unclear,Neurological and Mental Health,no,,yes,Irem,2024,test,False,True
+NCT06649500,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Irem,2024,dev,False,True
+NCT06828692,Screening and Predictive Modeling,Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT05335096,"Patient Education, Self-Management, and Remote Care",Text,Infectious Disease,no,,yes,Irem,2024,test,False,True
+NCT06819423,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT05514301,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Irem,2023,test,False,True
+NCT07239869,"Patient Education, Self-Management, and Remote Care",Unclear,Neurological and Mental Health,no,,yes,Irem,2025,test,False,True
+NCT05188183,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Irem,2022,test,False,True
+NCT06742294,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Human Behavior,no,,yes,Irem,2022,test,False,True
+NCT07286019,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT06059300,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Irem,2023,test,False,True
+NCT05923645,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,no,,yes,Irem,2023,test,False,True
+NCT05127837,Healthcare Professional Training and Education,Multimodal,Neurological and Mental Health,no,,yes,Irem,2022,test,False,True
+NCT07045077,Healthcare Professional Training and Education,Text,Neurological and Mental Health,yes,,yes,Irem,2025,test,False,True
+NCT06013852,Image-Based Computer-Guided Analysis,Visual,Musculoskeletal Health,no,,yes,Irem,2024,dev,False,True
+NCT06997107,"Patient Education, Self-Management, and Remote Care",Text,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2025,test,False,True
+NCT06200636,Screening and Predictive Modeling,Biomarker/Omics Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT07060599,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Irem,2025,test,False,True
+NCT06602609,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,True,False
+NCT07187726,Screening and Predictive Modeling,Structured Clinical Data,Cancer,no,,yes,Irem,2025,test,False,True
+NCT07066514,"Patient Education, Self-Management, and Remote Care",Visual,Musculoskeletal Health,no,,yes,Irem,2025,test,False,True
+NCT06473558,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Irem,2026,test,False,True
+NCT05865249,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Respiratory Conditions,no,,yes,Irem,2023,dev,False,True
+NCT05470478,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Irem,2026,test,False,True
+NCT06979778,"Patient Education, Self-Management, and Remote Care",Multimodal,Neurological and Mental Health,no,,yes,Irem,2025,test,False,True
+NCT07197892,"Patient Education, Self-Management, and Remote Care",Text,"Women's, Reproductive, and Maternal Health",no,,yes,Irem,2025,test,False,True
+NCT06854315,"Patient Education, Self-Management, and Remote Care",Text,Cancer,yes,,yes,Irem,2024,test,False,True
+NCT06963606,Image-Based Computer-Guided Analysis,Visual,Infectious Disease,no,,yes,Irem,2025,test,False,True
+NCT05813938,Screening and Predictive Modeling,Structured Clinical Data,"General Medicine, Healthcare Education & Support",no,,yes,Irem,2022,test,False,True
+NCT06594055,"Patient Education, Self-Management, and Remote Care",Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Irem,2023,test,False,True
+NCT07259278,"Patient Education, Self-Management, and Remote Care",Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT07252934,"Patient Education, Self-Management, and Remote Care",Multimodal,"General Medicine, Healthcare Education & Support",yes,,yes,Irem,2025,dev,False,True
+NCT06932133,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Irem,2025,test,False,True
+NCT07150052,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Irem,2025,test,False,True
+NCT06738641,Screening and Predictive Modeling,Structured Clinical Data,Human Behavior,no,,yes,Irem,2024,test,False,True
+NCT07230366,Intervention Planning and Optimization,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Irem,2026,test,False,True
+NCT06331429,Intervention Planning and Optimization,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Irem,2024,test,False,True
+NCT07077694,Image-Based Computer-Guided Analysis,Visual,Dental and Oral Health,no,,yes,Irem,2024,test,False,True
+NCT05362656,Image-Based Computer-Guided Analysis,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Irem,2022,test,False,True
+NCT06317181,Image-Based Computer-Guided Analysis,Multimodal,Cancer,no,,yes,Irem,2024,test,False,True
+NCT07256730,Image-Based Computer-Guided Analysis,Visual,Musculoskeletal Health,no,,yes,Irem,2024,test,False,True
+NCT06469671,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Sweta,2024,test,False,True
+NCT05789901,"Patient Education, Self-Management, and Remote Care",Text,Cancer,yes,,yes,Sweta,2024,dev,False,True
+NCT05285657,Screening and Predictive Modeling,Multimodal,Infectious Disease,no,,yes,Sweta,2022,dev,False,True
+NCT06828900,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,yes,,yes,Sweta,2024,test,False,True
+NCT06829420,Intervention Planning and Optimization,Audio/Speech,Neurological and Mental Health,yes,,yes,Sweta,2025,test,False,True
+NCT06749145,Screening and Predictive Modeling,Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,False,True
+NCT06628102,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Sweta,2023,test,False,True
+NCT05844241,Intervention Planning and Optimization,Audio/Speech,Neurological and Mental Health,no,,yes,Sweta,2023,test,False,True
+NCT06644339,"Patient Education, Self-Management, and Remote Care",Audio/Speech,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2024,test,False,True
+NCT06682494,"Patient Education, Self-Management, and Remote Care",Text,Cancer,yes,,yes,Sweta,2025,test,False,True
+NCT07234929,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Sweta,2025,dev,False,True
+NCT06952725,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,yes,,yes,Sweta,2026,dev,False,True
+NCT06469606,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Sweta,2024,test,False,True
+NCT07082049,"Patient Education, Self-Management, and Remote Care",Text,Cancer,yes,,yes,Sweta,2025,test,False,True
+NCT07126548,"Patient Education, Self-Management, and Remote Care",Behavioral & Interaction Data,Cancer,no,,yes,Sweta,2025,test,False,True
+NCT05687968,"Patient Education, Self-Management, and Remote Care",Visual,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2022,test,False,True
+NCT07051343,Healthcare Professional Training and Education,Text,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2025,test,False,True
+NCT07036926,"Patient Education, Self-Management, and Remote Care",Visual,Cardiovascular and Metabolic Disease,yes,,yes,Sweta,2025,test,False,True
+NCT06505317,Screening and Predictive Modeling,Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2026,test,False,True
+NCT06145152,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,Human Behavior,no,,yes,Sweta,2023,test,False,True
+NCT06984978,Intervention Planning and Optimization,Visual,Musculoskeletal Health,no,,yes,Sweta,2024,dev,False,True
+NCT06998979,Intervention Planning and Optimization,Audio/Speech,Dental and Oral Health,yes,,yes,Sweta,2024,test,False,True
+NCT07064382,"Patient Education, Self-Management, and Remote Care",Multimodal,Neurological and Mental Health,no,no,yes,Sweta,2025,test,False,True
+NCT06273579,Healthcare Professional Training and Education,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2024,test,False,True
+NCT06796166,"Patient Education, Self-Management, and Remote Care",Text,Cancer,no,,yes,Sweta,2024,test,False,True
+NCT07200466,Screening and Predictive Modeling,Structured Clinical Data,Cancer,no,,yes,Sweta,2025,dev,False,True
+NCT06852794,Unclear,Unclear,Respiratory Conditions,yes,,yes,Sweta,2025,test,False,True
+NCT07070973,Intervention Planning and Optimization,Physiological Signals & Sensor Data,Cancer,no,,yes,Sweta,2025,test,False,True
+NCT07027618,Intervention Planning and Optimization,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Sweta,2025,test,False,True
+NCT06923410,Clinical Workflow and Operations Support,Structured Clinical Data,"General Medicine, Healthcare Education & Support",yes,yes,yes,Sweta,2025,test,False,True
+NCT06056518,Screening and Predictive Modeling,Structured Clinical Data,Gastrointestinal and Hepatic Disorders,no,,yes,Sweta,2024,test,True,False
+NCT06967090,Image-Based Computer-Guided Analysis,Visual,Dental and Oral Health,no,,yes,Sweta,2025,test,False,True
+NCT06272396,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2024,test,False,True
+NCT06624124,"Patient Education, Self-Management, and Remote Care",Behavioral & Interaction Data,Neurological and Mental Health,no,,yes,Sweta,2025,test,False,True
+NCT05139173,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,Musculoskeletal Health,no,,yes,Sweta,2022,dev,False,True
+NCT06647030,Intervention Planning and Optimization,Structured Clinical Data,Human Behavior,no,,yes,Sweta,2025,dev,False,True
+NCT06334965,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Sweta,2024,test,False,True
+NCT07020546,Intervention Planning and Optimization,Multimodal,"Women's, Reproductive, and Maternal Health",no,,yes,Sweta,2025,test,False,True
+NCT06962423,Unclear,Structured Clinical Data,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2025,test,False,True
+NCT06346496,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,yes,,yes,Sweta,2023,test,False,True
+NCT06001346,Screening and Predictive Modeling,Behavioral & Interaction Data,Neurological and Mental Health,no,,yes,Sweta,2023,test,False,True
+NCT06848803,"Patient Education, Self-Management, and Remote Care",Behavioral & Interaction Data,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2025,test,False,True
+NCT05802186,Intervention Planning and Optimization,Visual,Cancer,no,,yes,Sweta,2023,test,False,True
+NCT06138301,Screening and Predictive Modeling,Audio/Speech,Neurological and Mental Health,no,,yes,Sweta,2023,test,False,True
+NCT06917534,Screening and Predictive Modeling,Visual,Neurological and Mental Health,no,,yes,Sweta,2023,test,False,True
+NCT06062095,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Sweta,2023,dev,False,True
+NCT05382000,Clinical Workflow and Operations Support,Multimodal,"General Medicine, Healthcare Education & Support",no,,yes,Sweta,2022,test,False,True
+NCT06743321,"Patient Education, Self-Management, and Remote Care",Audio/Speech,Neurological and Mental Health,yes,,yes,Sweta,2025,dev,True,False
+NCT06935591,Intervention Planning and Optimization,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,False,True
+NCT05816473,"Patient Education, Self-Management, and Remote Care",Text,Gastrointestinal and Hepatic Disorders,yes,,yes,Sweta,2023,test,False,True
+NCT05312437,Screening and Predictive Modeling,Structured Clinical Data,Neurological and Mental Health,no,,yes,Sweta,2022,test,False,True
+NCT07081737,Screening and Predictive Modeling,Multimodal,Musculoskeletal Health,no,,yes,Sweta,2026,test,False,True
+NCT05704920,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Sweta,2024,test,False,True
+NCT07018648,"Patient Education, Self-Management, and Remote Care",Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2025,test,False,True
+NCT06913049,Screening and Predictive Modeling,Structured Clinical Data,Other,no,,yes,Sweta,2026,test,False,True
+NCT07027189,Screening and Predictive Modeling,Visual,Dental and Oral Health,no,,yes,Sweta,2025,test,False,True
+NCT06776393,Image-Based Computer-Guided Analysis,Multimodal,Speech and Communication,no,,yes,Sweta,2025,test,False,True
+NCT07073742,Screening and Predictive Modeling,Structured Clinical Data,Other,no,no,yes,Sweta,2025,test,False,True
+NCT05140642,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2022,test,False,True
+NCT07040189,Intervention Planning and Optimization,Text,Cancer,no,,yes,Sweta,2025,dev,False,True
+NCT05630950,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Sweta,2022,test,False,True
+NCT06597123,Healthcare Professional Training and Education,Multimodal,Neurological and Mental Health,no,,yes,Sweta,2025,test,False,True
+NCT06931743,"Patient Education, Self-Management, and Remote Care",Multimodal,Cancer,no,,yes,Sweta,2025,test,True,False
+NCT07107880,Healthcare Professional Training and Education,Multimodal,"General Medicine, Healthcare Education & Support",yes,,yes,Sweta,2025,test,False,True
+NCT05412420,Screening and Predictive Modeling,Structured Clinical Data,Cancer,no,,yes,Sweta,2022,test,False,True
+NCT06367179,Screening and Predictive Modeling,Visual,Other,no,,yes,Sweta,2024,test,False,True
+NCT06556329,Intervention Planning and Optimization,Behavioral & Interaction Data,Neurological and Mental Health,no,,yes,Sweta,2024,test,False,True
+NCT06306599,Image-Based Computer-Guided Analysis,Visual,Cardiovascular and Metabolic Disease,no,,yes,Sweta,2023,test,False,True
+NCT05406336,Screening and Predictive Modeling,Unclear,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT07102173,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Respiratory Conditions,no,,yes,Nevruz,2025,test,False,True
+NCT07288229,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT06765525,Image-Based Computer-Guided Analysis,Visual,Musculoskeletal Health,no,,yes,Nevruz,2025,test,False,True
+NCT06836258,Clinical Workflow and Operations Support,Audio/Speech,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2025,test,False,True
+NCT05384392,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,,yes,Nevruz,2025,test,False,True
+NCT06643715,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Nevruz,2024,test,False,True
+NCT06264258,"Patient Education, Self-Management, and Remote Care",Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,test,False,True
+NCT06803420,Image-Based Computer-Guided Analysis,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2025,dev,False,True
+NCT07251140,Screening and Predictive Modeling,Audio/Speech,Neurological and Mental Health,no,,yes,Nevruz,2025,test,False,True
+NCT06569017,"Patient Education, Self-Management, and Remote Care",Text,"Women's, Reproductive, and Maternal Health",yes,,yes,Nevruz,2024,test,False,True
+NCT06347991,Intervention Planning and Optimization,Multimodal,Musculoskeletal Health,no,,yes,Nevruz,2024,test,False,True
+NCT06978790,Clinical Workflow and Operations Support,Healthcare Administrative and Operational Data,Neurological and Mental Health,yes,,yes,Nevruz,2026,test,False,True
+NCT06862297,Image-Based Computer-Guided Analysis,Multimodal,Respiratory Conditions,no,,yes,Nevruz,2024,test,False,True
+NCT07021781,Screening and Predictive Modeling,Text,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2024,dev,False,True
+NCT06528509,"Patient Education, Self-Management, and Remote Care",Visual,Ophthalmology and Sensory Health,yes,,yes,Nevruz,2024,test,False,True
+NCT06299384,"Patient Education, Self-Management, and Remote Care",Audio/Speech,Neurological and Mental Health,no,,yes,Nevruz,2024,test,False,True
+NCT06191952,Screening and Predictive Modeling,Audio/Speech,Neurological and Mental Health,no,,yes,Nevruz,2023,test,False,True
+NCT06324981,"Patient Education, Self-Management, and Remote Care",Text,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,test,False,True
+NCT05344859,Intervention Planning and Optimization,Text,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2023,test,False,True
+NCT05978986,Screening and Predictive Modeling,Visual,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2023,dev,False,True
+NCT07166705,"Patient Education, Self-Management, and Remote Care",Multimodal,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2025,dev,False,True
+NCT07230795,Screening and Predictive Modeling,Structured Clinical Data,Cancer,no,,yes,Nevruz,2025,test,False,True
+NCT06685861,"Patient Education, Self-Management, and Remote Care",Unclear,Neurological and Mental Health,no,,yes,Nevruz,2024,test,False,True
+NCT05463289,Image-Based Computer-Guided Analysis,Visual,Ophthalmology and Sensory Health,no,,yes,Nevruz,2022,test,True,False
+NCT06666907,Image-Based Computer-Guided Analysis,Visual,Dental and Oral Health,no,,yes,Nevruz,2024,test,False,True
+NCT06630078,Screening and Predictive Modeling,Multimodal,Cancer,no,,yes,Nevruz,2024,test,False,True
+NCT06968533,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,dev,False,True
+NCT06546904,Image-Based Computer-Guided Analysis,Visual,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2024,test,False,True
+NCT05339750,Screening and Predictive Modeling,Visual,Other,no,,yes,Nevruz,2022,dev,False,True
+NCT07123233,Screening and Predictive Modeling,Unclear,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT06957093,Screening and Predictive Modeling,Multimodal,Human Behavior,no,,yes,Nevruz,2025,dev,False,True
+NCT06522815,Screening and Predictive Modeling,Multimodal,Respiratory Conditions,no,,yes,Nevruz,2022,test,False,True
+NCT06417333,"Patient Education, Self-Management, and Remote Care",Audio/Speech,Neurological and Mental Health,no,,yes,Nevruz,2023,test,False,True
+NCT07265011,Screening and Predictive Modeling,Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Nevruz,2024,dev,False,True
+NCT07160998,"Patient Education, Self-Management, and Remote Care",Multimodal,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,dev,True,False
+NCT06963957,"Patient Education, Self-Management, and Remote Care",Text,"General Medicine, Healthcare Education & Support",yes,,yes,Nevruz,2025,test,False,True
+NCT05272267,Clinical Workflow and Operations Support,Multimodal,"General Medicine, Healthcare Education & Support",no,,yes,Nevruz,2022,dev,False,True
+NCT06702423,"Patient Education, Self-Management, and Remote Care",Text,Infectious Disease,no,,yes,Nevruz,2024,test,True,False
+NCT07189715,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,yes,,yes,Nevruz,2025,dev,False,True
+NCT06454097,Screening and Predictive Modeling,Multimodal,Cancer,no,,yes,Nevruz,2024,test,False,True
+NCT06607497,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,test,False,True
+NCT07145723,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,no,,yes,Nevruz,2025,test,False,True
+NCT06923995,Screening and Predictive Modeling,Multimodal,Neurological and Mental Health,no,yes,yes,Nevruz,2025,test,False,True
+NCT07158203,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Nevruz,2025,dev,False,True
+NCT06570070,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,no,,yes,Nevruz,2024,test,True,False
+NCT05953883,Screening and Predictive Modeling,Biomarker/Omics Data,Cancer,no,,yes,Nevruz,2022,test,False,True
+NCT05953441,Healthcare Professional Training and Education,Unclear,Infectious Disease,no,,yes,Nevruz,2022,test,False,True
+NCT05444270,Screening and Predictive Modeling,Multimodal,Cancer,no,,yes,Nevruz,2022,test,False,True
+NCT06275503,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,test,False,True
+NCT05705869,Screening and Predictive Modeling,Visual,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2022,test,False,True
+NCT05904418,Image-Based Computer-Guided Analysis,Visual,Musculoskeletal Health,no,,yes,Nevruz,2023,test,False,True
+NCT07144540,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,yes,,yes,Nevruz,2025,test,False,True
+NCT05215756,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2024,test,False,True
+NCT06482541,Intervention Planning and Optimization,Unclear,Other,no,,yes,Nevruz,2024,test,False,True
+NCT05985473,Intervention Planning and Optimization,Audio/Speech,Ophthalmology and Sensory Health,no,,yes,Nevruz,2024,test,False,True
+NCT06864702,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Nevruz,2023,test,False,True
+NCT07111637,Image-Based Computer-Guided Analysis,Visual,Neurological and Mental Health,no,,yes,Nevruz,2025,test,False,True
+NCT07149142,Screening and Predictive Modeling,Visual,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2026,test,False,True
+NCT07173673,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Cardiovascular and Metabolic Disease,no,,yes,Nevruz,2025,test,False,True
+NCT06944353,Screening and Predictive Modeling,Multimodal,Gastrointestinal and Hepatic Disorders,no,,yes,Nevruz,2025,test,False,True
+NCT05956886,"Patient Education, Self-Management, and Remote Care",Text,Neurological and Mental Health,no,,yes,Nevruz,2023,test,False,True
+NCT07198581,Intervention Planning and Optimization,Text,Cancer,yes,,yes,Nevruz,2025,test,True,False
+NCT07025473,Screening and Predictive Modeling,Visual,Infectious Disease,no,,yes,Nevruz,2025,test,False,True
+NCT07206589,Screening and Predictive Modeling,Structured Clinical Data,Cancer,no,,yes,Everyone,2026,dev,False,True
+NCT06297382,Healthcare Professional Training and Education,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Everyone,2024,test,False,True
+NCT06275997,Screening and Predictive Modeling,Visual,Cancer,no,,yes,Everyone,2024,test,False,True
+NCT05562778,"Patient Education, Self-Management, and Remote Care",Text,Cancer,no,,yes,Everyone,2023,test,False,True
+NCT06704282,"Patient Education, Self-Management, and Remote Care",Multimodal,Neurological and Mental Health,no,,yes,Everyone,2024,test,False,True
+NCT07120347,Screening and Predictive Modeling,Physiological Signals & Sensor Data,Neurological and Mental Health,no,,yes,Everyone,2024,test,False,True
+NCT06382038,Intervention Planning and Optimization,Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Everyone,2025,test,True,False
+NCT05187585,Screening and Predictive Modeling,Visual,Musculoskeletal Health,no,,yes,Everyone,2022,test,False,True
+NCT05953948,"Patient Education, Self-Management, and Remote Care",Structured Clinical Data,Gastrointestinal and Hepatic Disorders,no,,yes,Everyone,2025,test,False,True
+NCT06553274,Screening and Predictive Modeling,Structured Clinical Data,Other,no,,yes,Everyone,2024,test,False,True
+NCT06934239,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Everyone,2025,dev,False,True
+NCT06612281,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Everyone,2024,test,False,True
+NCT06809634,Healthcare Professional Training and Education,Text,"General Medicine, Healthcare Education & Support",yes,,yes,Everyone,2023,test,False,True
+NCT06050967,Intervention Planning and Optimization,Structured Clinical Data,Cardiovascular and Metabolic Disease,no,,yes,Everyone,2022,test,False,True
+NCT06434818,Screening and Predictive Modeling,Structured Clinical Data,Neurological and Mental Health,no,,yes,Everyone,2023,test,False,True
+NCT06492486,Intervention Planning and Optimization,Visual,Cancer,no,,yes,Everyone,2025,test,False,True
+NCT06884943,"Patient Education, Self-Management, and Remote Care",Audio/Speech,Speech and Communication,no,,yes,Everyone,2024,dev,False,True
+NCT07186803,Healthcare Professional Training and Education,Visual,Gastrointestinal and Hepatic Disorders,no,,yes,Everyone,2025,test,False,True
+NCT05698212,Screening and Predictive Modeling,Structured Clinical Data,"Women's, Reproductive, and Maternal Health",no,,yes,Everyone,2022,test,False,True
+NCT06835725,Intervention Planning and Optimization,Visual,Cancer,no,,yes,Everyone,2025,test,False,True
+NCT07171086,Image-Based Computer-Guided Analysis,Visual,"Women's, Reproductive, and Maternal Health",no,,yes,Everyone,2025,test,False,True
+NCT05222464,Screening and Predictive Modeling,Structured Clinical Data,Cancer,no,,yes,Everyone,2022,test,False,True
+NCT05946824,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Everyone,2023,test,False,True
+NCT06270355,Image-Based Computer-Guided Analysis,Visual,Cancer,no,,yes,Everyone,2024,test,False,True
