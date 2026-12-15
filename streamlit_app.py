@@ -29,18 +29,25 @@ STATUS_LABEL = {
 st.set_page_config(page_title="AI Interventional Clinical Trials", layout="wide")
 st.html("""
 <style>
-.block-container {max-width: 1320px; padding-top: 2.2rem; padding-bottom: 2rem;}
-h1 {font-weight: 700; letter-spacing: -0.02em; margin-bottom: 0 !important;}
-p.subtitle {color: #6b7280; font-size: 1.02rem; margin: 0.2rem 0 1.2rem 0;}
-.subtitle b {color: #1f2937; font-weight: 600;}
-p.card-title {font-weight: 600; font-size: 1.02rem; margin: 0.1rem 0 0 0.1rem;}
-p.card-note {color: #6b7280; font-size: 0.84rem; margin: -0.6rem 0 0 0.1rem;}
-.stTabs [data-baseweb="tab-list"] {gap: 1.5rem;}
-[data-testid="stTab"] p {font-size: 1.1rem !important; font-weight: 600;}
-[data-testid="stTab"] {padding: 0.5rem 0.2rem;}
-[data-testid="stMetricValue"] {font-weight: 700;}
-.footer {color: #6b7280; font-size: 0.82rem; border-top: 1px solid #e3e6eb;
-         margin-top: 1.5rem; padding-top: 0.9rem; line-height: 1.6;}
+.block-container {max-width: 1320px; padding-top: 1.4rem; padding-bottom: 0.8rem;}
+[data-testid="stHeader"] {height: 0; background: transparent;}
+[data-testid="stVerticalBlock"] {gap: 0.55rem;}
+[data-testid="stHorizontalBlock"] {gap: 0.7rem;}
+[data-testid="stVerticalBlockBorderWrapper"] > div {padding: 0.15rem 0.1rem;}
+h1 {font-weight: 700; letter-spacing: -0.02em; font-size: 1.75rem !important; padding: 0 !important;}
+p.subtitle {color: #6b7280; font-size: 0.9rem; margin: 0;}
+p.subtitle b {color: #1f2937; font-weight: 600;}
+p.card-title {font-weight: 600; font-size: 0.92rem; margin: 0 0 0 0.1rem;}
+p.card-title span {font-weight: 400; color: #6b7280; font-size: 0.8rem;}
+[data-testid="stTab"] p {font-size: 1rem !important; font-weight: 600;}
+[data-testid="stTab"] {padding: 0.25rem 0.2rem;}
+.stTabs [data-baseweb="tab-list"] {gap: 1.4rem;}
+[data-testid="stWidgetLabel"] p {font-size: 0.8rem;}
+.stats {display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.7rem;}
+.stat {background: #fff; border: 1px solid #e3e6eb; border-radius: 10px; padding: 0.45rem 0.9rem;}
+.stat .label {color: #6b7280; font-size: 0.78rem;}
+.stat .value {color: #1f2937; font-size: 1.5rem; font-weight: 700; line-height: 1.25;}
+.footer {color: #6b7280; font-size: 0.74rem; line-height: 1.5; margin-top: 0.2rem;}
 .footer a {color: #257de0; text-decoration: none;}
 </style>
 """)
@@ -51,6 +58,7 @@ def load():
     d = pd.read_csv(DATA)
     d["source"] = d.label_source.map(lambda s: "Reviewer" if s == "reviewer" else "LLM")
     d["generative"] = d.generative_ai.map({"yes": "Generative AI", "no": "Non-generative AI"}).fillna("Non-generative AI")
+    d["modality"] = d.modality.replace({"Healthcare Administrative and Operational Data": "Administrative & Operational Data"})
     d["status"] = d.overall_status.map(STATUS_LABEL).fillna(d.overall_status)
     d["conditions_list"] = d.condition_category.fillna("No disease classification").str.split("; ")
     d["countries_list"] = d.countries.fillna("").map(lambda s: [c for c in s.split("; ") if c])
@@ -69,11 +77,11 @@ def iso3(name):
             return None
 
 
-def style(fig, height=340):
+def style(fig, height=230):
     fig.update_layout(
         height=height, margin=dict(l=4, r=4, t=4, b=4), plot_bgcolor="rgba(0,0,0,0)",
-        paper_bgcolor="rgba(0,0,0,0)", font=dict(family="Inter, sans-serif", size=12.5, color=TEXT),
-        bargap=0.28, legend=dict(orientation="h", yanchor="bottom", y=1.0, x=0, title=None),
+        paper_bgcolor="rgba(0,0,0,0)", font=dict(family="Inter, sans-serif", size=11.5, color=TEXT),
+        bargap=0.28, legend=dict(orientation="h", yanchor="bottom", y=0.98, x=0, title=None, font_size=11),
         hoverlabel=dict(bgcolor="white", font_color=TEXT, bordercolor="#e3e6eb"),
     )
     fig.update_xaxes(showgrid=False, title=None, tickfont_color=TEXT_2, linecolor="#d1d5db")
@@ -81,7 +89,7 @@ def style(fig, height=340):
     return fig
 
 
-def hbar(counts, height=340):
+def hbar(counts, height=230):
     counts = counts.sort_values()
     fig = go.Figure(go.Bar(
         x=counts.values, y=counts.index, orientation="h", marker_color=BLUE,
@@ -89,7 +97,7 @@ def hbar(counts, height=340):
         textfont_color=TEXT_2, hovertemplate="%{y}: %{x} trials<extra></extra>",
     ))
     fig = style(fig, height)
-    fig.update_layout(bargap=0.22, margin=dict(r=36))
+    fig.update_layout(bargap=0.2, margin=dict(r=34))
     fig.update_xaxes(showticklabels=False, showline=False)
     fig.update_yaxes(gridcolor="rgba(0,0,0,0)", tickfont_color=TEXT)
     return fig
@@ -97,10 +105,15 @@ def hbar(counts, height=340):
 
 def card(title, note=None):
     box = st.container(border=True)
-    box.html(f'<p class="card-title">{title}</p>')
-    if note:
-        box.html(f'<p class="card-note">{note}</p>')
+    extra = f" <span>· {note}</span>" if note else ""
+    box.html(f'<p class="card-title">{title}{extra}</p>')
     return box
+
+
+def stats(items):
+    cells = "".join(f'<div class="stat"><div class="label">{k}</div><div class="value">{v}</div></div>'
+                    for k, v in items)
+    st.html(f'<div class="stats">{cells}</div>')
 
 
 df = load()
@@ -113,7 +126,7 @@ st.html(
 )
 
 # ---------------- filters ----------------
-with st.container(border=True):
+with st.container():
     f1, f2, f3, f4, f5 = st.columns([1.3, 1, 1, 1, 0.8])
     years = sorted(df.start_year.unique())
     year_range = f1.select_slider("Start year", options=years, value=(min(years), max(years)))
@@ -142,58 +155,55 @@ overview, explore = st.tabs(["Overview", "Explore trials"])
 
 # ---------------- tab 1: overview ----------------
 with overview:
-    k1, k2, k3, k4 = st.columns(4)
-    k1.metric("Trials", f"{len(d):,}", border=True)
-    k2.metric("Registered since Dec 17, 2025", f"{int((d.first_posted > REVIEW_CUTOFF).sum()):,}", border=True)
-    k3.metric("Generative AI", f"{(d.generative == 'Generative AI').mean():.0%}", border=True)
-    k4.metric("Countries", f"{len({c for cs in d.countries_list for c in cs})}", border=True)
+    stats([
+        ("Trials", f"{len(d):,}"),
+        ("Registered since Dec 17, 2025", f"{int((d.first_posted > REVIEW_CUTOFF).sum()):,}"),
+        ("Generative AI", f"{(d.generative == 'Generative AI').mean():.0%}"),
+        ("Randomized", f"{(d.allocation == 'RANDOMIZED').mean():.0%}"),
+        ("Countries", f"{len({c for cs in d.countries_list for c in cs})}"),
+    ])
 
-    c1, c2 = st.columns(2)
+    c1, c2, c3 = st.columns([1.15, 1, 1])
     with c1:
-        with card("Trials by start year", "Years after the current year are planned start dates."):
+        with card("Trials by start year", "later years are planned"):
             by_year = d.groupby(["start_year", "generative"]).size().reset_index(name="trials")
             fig = px.bar(by_year, x="start_year", y="trials", color="generative",
                          color_discrete_map={"Non-generative AI": BLUE, "Generative AI": ORANGE},
                          category_orders={"generative": ["Non-generative AI", "Generative AI"]})
             fig.update_traces(hovertemplate="%{x}: %{y} trials<extra>%{fullData.name}</extra>",
-                              marker_line_color="white", marker_line_width=2)
+                              marker_line_color="white", marker_line_width=1.5)
             fig.update_xaxes(type="category")
-            st.plotly_chart(style(fig), width="stretch", config={"displayModeBar": False})
-    with c2:
-        with card("Newly registered trials per month",
-                  "First posted after the original search (Dec 17, 2025); the current month is incomplete."):
+            st.plotly_chart(style(fig, 165), width="stretch", config={"displayModeBar": False})
+        with card("New registrations per month", "since Dec 17, 2025"):
             new = d[d.first_posted > REVIEW_CUTOFF]
             if new.empty:
                 st.caption("No newly registered trials match these filters.")
             else:
                 per_month = new.first_posted.str[:7].value_counts().sort_index()
-                labels = pd.to_datetime(per_month.index).strftime("%b %y")
+                labels = pd.to_datetime(per_month.index).strftime("%b<br>%y")
                 colors = [BLUE] * (len(per_month) - 1) + [BLUE_LIGHT]
                 fig = go.Figure(go.Bar(x=labels, y=per_month.values, marker_color=colors,
-                                       marker_cornerradius=4,
+                                       marker_cornerradius=3,
                                        hovertemplate="%{x}: %{y} trials<extra></extra>"))
-                fig.update_xaxes(type="category")
-                st.plotly_chart(style(fig), width="stretch", config={"displayModeBar": False})
-
-    c3, c4 = st.columns(2)
-    with c3:
-        with card("Data modality", "Type of data the AI system uses as input."):
-            st.plotly_chart(hbar(d.modality.value_counts(), height=400), width="stretch",
+                fig.update_xaxes(type="category", tickangle=0, tickfont_size=10)
+                st.plotly_chart(style(fig, 150), width="stretch", config={"displayModeBar": False})
+    with c2:
+        with card("Data modality", "input data of the AI"):
+            st.plotly_chart(hbar(d.modality.value_counts(), height=410), width="stretch",
                             config={"displayModeBar": False})
-    with c4:
-        with card("Condition category", "Grouped from MeSH terms. A trial can be in more than one category."):
-            st.plotly_chart(hbar(d.conditions_list.explode().value_counts(), height=400), width="stretch",
+    with c3:
+        with card("Condition category", "from MeSH terms"):
+            st.plotly_chart(hbar(d.conditions_list.explode().value_counts(), height=410), width="stretch",
                             config={"displayModeBar": False})
 
 # ---------------- tab 2: explore ----------------
 with explore:
-    m1, m2 = st.columns([2.2, 1])
+    by_country = d.countries_list.explode().dropna().value_counts().rename_axis("country").reset_index(name="trials")
+    by_country["iso3"] = by_country.country.map(iso3)
+    no_country = int((d.countries_list.map(len) == 0).sum())
+    m1, m2, m3 = st.columns([1.6, 1, 1])
     with m1:
-        by_country = d.countries_list.explode().dropna().value_counts().rename_axis("country").reset_index(name="trials")
-        by_country["iso3"] = by_country.country.map(iso3)
-        no_country = int((d.countries_list.map(len) == 0).sum())
-        with card("Trials by country", f"Trials with sites in several countries are counted in each. "
-                                       f"{no_country} trials list no country."):
+        with card("Trials by country", f"multi-country trials counted in each; {no_country} list none"):
             fig = px.choropleth(by_country.dropna(subset=["iso3"]), locations="iso3", color="trials",
                                 hover_name="country", color_continuous_scale=["#dbeafe", BLUE, "#0e3d7e"])
             fig.update_traces(hovertemplate="%{hovertext}: %{z} trials<extra></extra>",
@@ -201,21 +211,28 @@ with explore:
             fig.update_geos(showframe=False, showcoastlines=False, projection_type="natural earth",
                             bgcolor="rgba(0,0,0,0)", landcolor="#eceef1", showland=True,
                             showcountries=True, countrycolor="white", lataxis_range=[-58, 85])
-            fig.update_layout(height=380, margin=dict(l=0, r=0, t=0, b=0), paper_bgcolor="rgba(0,0,0,0)",
+            fig.update_layout(height=185, margin=dict(l=0, r=0, t=0, b=0), paper_bgcolor="rgba(0,0,0,0)",
                               font=dict(family="Inter, sans-serif", color=TEXT_2),
-                              coloraxis_colorbar=dict(title="Trials", thickness=10, len=0.7))
+                              coloraxis_colorbar=dict(title=None, thickness=8, len=0.8))
             st.plotly_chart(fig, width="stretch", config={"displayModeBar": False})
     with m2:
-        with card("Recruitment status"):
-            st.plotly_chart(hbar(d.status.value_counts(), height=200), width="stretch",
-                            config={"displayModeBar": False})
         with card("Top countries"):
-            top = by_country.head(5).set_index("country").trials
-            st.plotly_chart(hbar(top, height=170), width="stretch", config={"displayModeBar": False})
+            top = by_country.head(7).set_index("country").trials
+            st.plotly_chart(hbar(top, height=185), width="stretch", config={"displayModeBar": False})
+    with m3:
+        with card("Recruitment status"):
+            st.plotly_chart(hbar(d.status.value_counts(), height=185), width="stretch",
+                            config={"displayModeBar": False})
 
     with st.container(border=True):
-        search = st.text_input("Search trial titles", placeholder="e.g. colonoscopy, chatbot, sepsis")
+        s1, s2, s3 = st.columns([3, 0.6, 1], vertical_alignment="bottom")
+        search = s1.text_input("Search trial titles", placeholder="e.g. colonoscopy, chatbot, sepsis",
+                               label_visibility="collapsed")
         table = d if not search else d[d.brief_title.str.contains(search, case=False, na=False, regex=False)]
+        s2.caption(f"{len(table):,} trials")
+        s3.download_button("Download data (CSV)",
+                           table.drop(columns=["conditions_list", "countries_list"]).to_csv(index=False),
+                           file_name="ai_interventional_trials.csv", mime="text/csv", width="stretch")
         st.dataframe(
             table[["url", "brief_title", "start_year", "status", "modality", "generative",
                    "condition_category", "countries", "source"]].sort_values("start_year", ascending=False),
@@ -228,13 +245,8 @@ with explore:
                 "condition_category": "Condition category", "countries": "Countries",
                 "source": st.column_config.TextColumn("Annotated by", width="small"),
             },
-            hide_index=True, width="stretch", height=430,
+            hide_index=True, width="stretch", height=212, row_height=30,
         )
-        b1, b2 = st.columns([3, 1], vertical_alignment="center")
-        b1.caption(f"{len(table):,} trials")
-        b2.download_button("Download data (CSV)",
-                           table.drop(columns=["conditions_list", "countries_list"]).to_csv(index=False),
-                           file_name="ai_interventional_trials.csv", mime="text/csv", width="stretch")
 
 # ---------------- footer ----------------
 paper = f'<a href="{PAPER_URL}" target="_blank">{PAPER_CITATION}</a>' if PAPER_URL else PAPER_CITATION
