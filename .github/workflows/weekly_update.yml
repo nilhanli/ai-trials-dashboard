@@ -25,7 +25,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      - run: pip install requests pandas anthropic nbconvert ipykernel
+      - run: pip install requests==2.34.2 pandas==3.0.5 anthropic==2.21.0 nbconvert==7.18.0 ipykernel==7.4.0
 
       - name: Run pipeline
         run: |
@@ -37,7 +37,15 @@ jobs:
           fetch_token
           ( while true; do sleep 240; fetch_token; done ) &
           jupyter nbconvert --to notebook --execute pipeline.ipynb \
-            --ExecutePreprocessor.timeout=-1 --output-dir /tmp
+            --ExecutePreprocessor.timeout=-1 --output-dir run_output
+
+      - name: Keep the executed notebook
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pipeline-run-${{ github.run_number }}
+          path: run_output/pipeline.ipynb
+          retention-days: 90
 
       - name: Commit updated data
         run: |
