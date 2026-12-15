@@ -13,7 +13,8 @@ PAPER_CITATION = ("Bozkurt S, et al. AI Use in Interventional Clinical Trials Re
                   "ClinicalTrials.gov. JAMA Netw Open. 2026. doi:10.1001/jamanetworkopen.2026.42797")
 PAPER_URL = "https://doi.org/10.1001/jamanetworkopen.2026.42797"
 
-BLUE, BLUE_LIGHT, ORANGE = "#257de0", "#a9cdf5", "#f47230"
+BLUE, BLUE_LIGHT, ORANGE, GREY = "#257de0", "#a9cdf5", "#f47230", "#b8bec8"
+NO_TERM = "No disease term"
 TEXT, TEXT_2 = "#1f2937", "#6b7280"
 GRID = "rgba(107,114,128,0.15)"
 COUNTRY_FIX = {
@@ -60,7 +61,8 @@ def load():
     d["generative"] = d.generative_ai.map({"yes": "Generative AI", "no": "Non-generative AI"}).fillna("Non-generative AI")
     d["modality"] = d.modality.replace({"Healthcare Administrative and Operational Data": "Administrative & Operational Data"})
     d["status"] = d.overall_status.map(STATUS_LABEL).fillna(d.overall_status)
-    d["conditions_list"] = d.condition_category.fillna("No disease classification").str.split("; ")
+    d["conditions_list"] = (d.condition_category.fillna(NO_TERM).str.replace("No disease classification", NO_TERM)
+                            .str.split("; ").map(lambda l: [c for c in l if c != "Other"] or l))
     d["countries_list"] = d.countries.fillna("").map(lambda s: [c for c in s.split("; ") if c])
     return d
 
@@ -89,10 +91,13 @@ def style(fig, height=230):
     return fig
 
 
-def hbar(counts, height=230):
+def hbar(counts, height=230, residual=()):
     counts = counts.sort_values()
+    counts = pd.concat([counts[counts.index.isin(residual)].sort_values(ascending=False),
+                        counts[~counts.index.isin(residual)]])
     fig = go.Figure(go.Bar(
-        x=counts.values, y=counts.index, orientation="h", marker_color=BLUE,
+        x=counts.values, y=counts.index, orientation="h",
+        marker_color=[GREY if c in residual else BLUE for c in counts.index],
         marker_cornerradius=4, text=counts.values, textposition="outside", cliponaxis=False,
         textfont_color=TEXT_2, hovertemplate="%{y}: %{x} trials<extra></extra>",
     ))
@@ -189,11 +194,12 @@ with overview:
                 st.plotly_chart(style(fig, 150), width="stretch", config={"displayModeBar": False})
     with c2:
         with card("Data modality", "input data of the AI"):
-            st.plotly_chart(hbar(d.modality.value_counts(), height=410), width="stretch",
+            st.plotly_chart(hbar(d.modality.value_counts(), height=410, residual=("Unclear",)), width="stretch",
                             config={"displayModeBar": False})
     with c3:
         with card("Condition category", "from MeSH terms"):
-            st.plotly_chart(hbar(d.conditions_list.explode().value_counts(), height=410), width="stretch",
+            st.plotly_chart(hbar(d.conditions_list.explode().value_counts(), height=410,
+                                 residual=("Other", NO_TERM)), width="stretch",
                             config={"displayModeBar": False})
 
 # ---------------- tab 2: explore ----------------
