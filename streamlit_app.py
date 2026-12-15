@@ -90,37 +90,29 @@ def style(fig, height=230):
     return fig
 
 
-def wrap(label, width=30):
-    words, lines, line = label.split(), [], ""
-    for w in words:
-        if line and len(line) + len(w) + 1 > width:
-            lines.append(line)
-            line = w
-        else:
-            line = f"{line} {w}".strip()
-    return "<br>".join(lines + [line])
+def short(label, limit=40):
+    return label if len(label) <= limit else label[:limit - 1].rstrip(" ,") + "…"
 
 
-def hbar(counts, height=230, residual=(), wrap_at=None, font_size=None):
+def hbar(counts, height=230, residual=(), font_size=11.5):
     counts = counts.sort_values()
     counts = pd.concat([counts[counts.index.isin(residual)].sort_values(ascending=False),
                         counts[~counts.index.isin(residual)]])
+    labels = [short(str(c)) for c in counts.index]
     fig = go.Figure(go.Bar(
-        x=counts.values, y=[wrap(c, wrap_at) for c in counts.index] if wrap_at else counts.index,
-        customdata=counts.index, orientation="h",
+        x=counts.values, y=labels, customdata=counts.index, orientation="h",
         marker_color=[GREY if c in residual else BLUE for c in counts.index],
         marker_cornerradius=4, text=counts.values, textposition="outside", cliponaxis=False,
-        textfont_color=TEXT_2, hovertemplate="%{customdata}: %{x} trials<extra></extra>",
+        textfont=dict(color=TEXT_2, size=font_size),
+        hovertemplate="%{customdata}: %{x} trials<extra></extra>",
     ))
     fig = style(fig, height)
-    fig.update_layout(bargap=0.2, margin=dict(r=34))
+    longest = max(len(label) for label in labels)
+    fig.update_layout(bargap=0.2, margin=dict(l=int(longest * font_size * 0.55) + 14, r=34))
     fig.update_xaxes(showticklabels=False, showline=False)
-    fig.update_yaxes(gridcolor="rgba(0,0,0,0)", tickfont_color=TEXT, automargin=False)
-    longest = max(len(str(c)) for c in counts.index)
-    fig.update_layout(margin=dict(l=int(longest * (font_size or 11.5) * 0.47) + 10))
-    if font_size:
-        fig.update_yaxes(tickfont_size=font_size)
-        fig.update_traces(textfont_size=font_size)
+    fig.update_yaxes(gridcolor="rgba(0,0,0,0)", automargin=False,
+                     tickfont=dict(color=TEXT, size=font_size,
+                                   family="Helvetica Neue, Helvetica, Arial, sans-serif"))
     return fig
 
 
