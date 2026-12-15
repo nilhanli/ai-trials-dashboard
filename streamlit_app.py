@@ -14,7 +14,7 @@ PAPER_CITATION = ("Bozkurt S, et al. AI Use in Interventional Clinical Trials Re
 PAPER_URL = "https://doi.org/10.1001/jamanetworkopen.2026.42797"
 
 BLUE, BLUE_LIGHT, ORANGE, GREY = "#257de0", "#a9cdf5", "#f47230", "#b8bec8"
-NO_TERM = "No disease term"
+NO_TERM = "No condition category"
 TEXT, TEXT_2 = "#1f2937", "#6b7280"
 GRID = "rgba(107,114,128,0.15)"
 COUNTRY_FIX = {
@@ -61,8 +61,7 @@ def load():
     d["generative"] = d.generative_ai.map({"yes": "Generative AI", "no": "Non-generative AI"}).fillna("Non-generative AI")
     d["modality"] = d.modality.replace({"Healthcare Administrative and Operational Data": "Administrative & Operational Data"})
     d["status"] = d.overall_status.map(STATUS_LABEL).fillna(d.overall_status)
-    d["conditions_list"] = (d.condition_category.fillna(NO_TERM).str.replace("No disease classification", NO_TERM)
-                            .str.split("; ").map(lambda l: [c for c in l if c != "Other"] or l))
+    d["conditions_list"] = d.condition_category.fillna(NO_TERM).str.split("; ")
     d["countries_list"] = d.countries.fillna("").map(lambda s: [c for c in s.split("; ") if c])
     return d
 
@@ -91,20 +90,37 @@ def style(fig, height=230):
     return fig
 
 
-def hbar(counts, height=230, residual=()):
+def wrap(label, width=30):
+    words, lines, line = label.split(), [], ""
+    for w in words:
+        if line and len(line) + len(w) + 1 > width:
+            lines.append(line)
+            line = w
+        else:
+            line = f"{line} {w}".strip()
+    return "<br>".join(lines + [line])
+
+
+def hbar(counts, height=230, residual=(), wrap_at=None, font_size=None):
     counts = counts.sort_values()
     counts = pd.concat([counts[counts.index.isin(residual)].sort_values(ascending=False),
                         counts[~counts.index.isin(residual)]])
     fig = go.Figure(go.Bar(
-        x=counts.values, y=counts.index, orientation="h",
+        x=counts.values, y=[wrap(c, wrap_at) for c in counts.index] if wrap_at else counts.index,
+        customdata=counts.index, orientation="h",
         marker_color=[GREY if c in residual else BLUE for c in counts.index],
         marker_cornerradius=4, text=counts.values, textposition="outside", cliponaxis=False,
-        textfont_color=TEXT_2, hovertemplate="%{y}: %{x} trials<extra></extra>",
+        textfont_color=TEXT_2, hovertemplate="%{customdata}: %{x} trials<extra></extra>",
     ))
     fig = style(fig, height)
     fig.update_layout(bargap=0.2, margin=dict(r=34))
     fig.update_xaxes(showticklabels=False, showline=False)
-    fig.update_yaxes(gridcolor="rgba(0,0,0,0)", tickfont_color=TEXT)
+    fig.update_yaxes(gridcolor="rgba(0,0,0,0)", tickfont_color=TEXT, automargin=False)
+    longest = max(len(str(c)) for c in counts.index)
+    fig.update_layout(margin=dict(l=int(longest * (font_size or 11.5) * 0.52) + 12))
+    if font_size:
+        fig.update_yaxes(tickfont_size=font_size)
+        fig.update_traces(textfont_size=font_size)
     return fig
 
 
@@ -168,7 +184,7 @@ with overview:
         ("Countries", f"{len({c for cs in d.countries_list for c in cs})}"),
     ])
 
-    c1, c2, c3 = st.columns([1.15, 1, 1])
+    c1, c2, c3 = st.columns([1.05, 0.85, 1.3])
     with c1:
         with card("Trials by start year", "later years are planned"):
             by_year = d.groupby(["start_year", "generative"]).size().reset_index(name="trials")
@@ -194,12 +210,12 @@ with overview:
                 st.plotly_chart(style(fig, 150), width="stretch", config={"displayModeBar": False})
     with c2:
         with card("Data modality", "input data of the AI"):
-            st.plotly_chart(hbar(d.modality.value_counts(), height=410, residual=("Unclear",)), width="stretch",
+            st.plotly_chart(hbar(d.modality.value_counts(), height=410, residual=("Unclear",), font_size=10.5), width="stretch",
                             config={"displayModeBar": False})
     with c3:
-        with card("Condition category", "from MeSH terms"):
+        with card("Condition category", "ClinicalTrials.gov categories"):
             st.plotly_chart(hbar(d.conditions_list.explode().value_counts(), height=410,
-                                 residual=("Other", NO_TERM)), width="stretch",
+                                 residual=(NO_TERM,), font_size=10.5), width="stretch",
                             config={"displayModeBar": False})
 
 # ---------------- tab 2: explore ----------------
@@ -260,7 +276,7 @@ st.html(f"""
 <div class="footer">
 Data: ClinicalTrials.gov, searched weekly. Trials in the original study (search date December 17, 2025) carry
 the reviewers' annotations; trials registered after that date are annotated by a large language model
-(Claude Haiku 5.5) using the same annotation codebook.<br>
+(Claude Haiku 5.5) using the same annotation codebook. Condition categories are those assigned by ClinicalTrials.gov from MeSH terms; a trial can belong to several.<br>
 Original study: {paper} · <a href="{REPO_URL}" target="_blank">Source code and data</a>
 </div>
 """)
