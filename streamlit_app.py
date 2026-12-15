@@ -116,6 +116,13 @@ def hbar(counts, height=230, residual=(), font_size=11.5):
     return fig
 
 
+def model_name(source):
+    words = source.split(" (")[0].split("-")
+    name = " ".join(w.capitalize() for w in words if not w.isdigit())
+    version = ".".join(w for w in words if w.isdigit())
+    return f"{name} {version}".strip()
+
+
 def card(title, note=None):
     box = st.container(border=True)
     extra = f" <span>· {note}</span>" if note else ""
@@ -170,7 +177,7 @@ overview, explore = st.tabs(["Overview", "Explore trials"])
 with overview:
     stats([
         ("Trials", f"{len(d):,}"),
-        ("Registered since Dec 17, 2025", f"{int((d.first_posted > REVIEW_CUTOFF).sum()):,}"),
+        ("First posted after Dec 17, 2025", f"{int((d.first_posted > REVIEW_CUTOFF).sum()):,}"),
         ("Generative AI", f"{(d.generative == 'Generative AI').mean():.0%}"),
         ("Randomized", f"{(d.allocation == 'RANDOMIZED').mean():.0%}"),
         ("Countries", f"{len({c for cs in d.countries_list for c in cs})}"),
@@ -187,7 +194,7 @@ with overview:
                               marker_line_color="white", marker_line_width=1.5)
             fig.update_xaxes(type="category")
             st.plotly_chart(style(fig, 165), width="stretch", config={"displayModeBar": False})
-        with card("New registrations per month", "since Dec 17, 2025"):
+        with card("Newly posted trials per month", "after Dec 17, 2025"):
             new = d[d.first_posted > REVIEW_CUTOFF]
             if new.empty:
                 st.caption("No newly registered trials match these filters.")
@@ -263,12 +270,13 @@ with explore:
         )
 
 # ---------------- footer ----------------
+llm_models = ", ".join(sorted({model_name(m) for m in df.label_source.unique() if m != "reviewer"}))
 paper = f'<a href="{PAPER_URL}" target="_blank">{PAPER_CITATION}</a>' if PAPER_URL else PAPER_CITATION
 st.html(f"""
 <div class="footer">
 Data: ClinicalTrials.gov, searched weekly. Trials in the original study (search date December 17, 2025) carry
 the reviewers' annotations; trials registered after that date are annotated by a large language model
-(Claude Haiku 5.5) using the same annotation codebook. Condition categories are the top-level MeSH disease categories of the MeSH terms ClinicalTrials.gov assigns; a trial can belong to several.<br>
+({llm_models}) using the same annotation codebook. Condition categories are the top-level MeSH disease categories of the MeSH terms ClinicalTrials.gov assigns; a trial can belong to several.<br>
 Original study: {paper} · <a href="{REPO_URL}" target="_blank">Source code and data</a>
 </div>
 """)
