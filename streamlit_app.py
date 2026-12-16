@@ -1,5 +1,6 @@
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
@@ -180,7 +181,7 @@ with overview:
         ("First posted after Dec 17, 2025", f"{int((d.first_posted > REVIEW_CUTOFF).sum()):,}"),
         ("Generative AI", f"{(d.generative == 'Generative AI').mean():.0%}"),
         ("Randomized", f"{(d.allocation == 'RANDOMIZED').mean():.0%}"),
-        ("Countries", f"{len({c for cs in d.countries_list for c in cs})}"),
+        ("Countries with sites", f"{len({c for cs in d.countries_list for c in cs})}"),
     ])
 
     c1, c2, c3 = st.columns([1.05, 0.85, 1.3])
@@ -224,17 +225,24 @@ with explore:
     no_country = int((d.countries_list.map(len) == 0).sum())
     m1, m2, m3 = st.columns([1.6, 1, 1])
     with m1:
-        with card("Trials by country", f"multi-country trials counted in each; {no_country} list none"):
-            fig = px.choropleth(by_country.dropna(subset=["iso3"]), locations="iso3", color="trials",
-                                hover_name="country", color_continuous_scale=["#dbeafe", BLUE, "#0e3d7e"])
-            fig.update_traces(hovertemplate="%{hovertext}: %{z} trials<extra></extra>",
-                              marker_line_color="white", marker_line_width=0.5)
+        note = ("incl. other countries of multinational trials" if sel_countries
+                else f"multinational trials counted in each; {no_country} list none")
+        with card("Trials by country", note):
+            mapped = by_country.dropna(subset=["iso3"])
+            ticks = [t for t in (1, 10, 100, 1000) if t <= max(mapped.trials.max(), 1)]
+            fig = go.Figure(go.Choropleth(
+                locations=mapped.iso3, z=np.log10(mapped.trials), customdata=mapped.trials,
+                text=mapped.country, colorscale=[[0, "#9fc6f2"], [0.5, BLUE], [1, "#0e3d7e"]],
+                zmin=0, zmax=max(np.log10(mapped.trials.max()), 1),
+                marker_line_color="white", marker_line_width=0.5,
+                hovertemplate="%{text}: %{customdata} trials<extra></extra>",
+                colorbar=dict(title=None, thickness=8, len=0.8, tickvals=np.log10(ticks), ticktext=ticks),
+            ))
             fig.update_geos(showframe=False, showcoastlines=False, projection_type="natural earth",
                             bgcolor="rgba(0,0,0,0)", landcolor="#eceef1", showland=True,
                             showcountries=True, countrycolor="white", lataxis_range=[-58, 85])
             fig.update_layout(height=185, margin=dict(l=0, r=0, t=0, b=0), paper_bgcolor="rgba(0,0,0,0)",
-                              font=dict(family="Inter, sans-serif", color=TEXT_2),
-                              coloraxis_colorbar=dict(title=None, thickness=8, len=0.8))
+                              font=dict(family="Inter, sans-serif", color=TEXT_2))
             st.plotly_chart(fig, width="stretch", config={"displayModeBar": False})
     with m2:
         with card("Top countries"):
