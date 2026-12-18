@@ -1,12 +1,12 @@
 # A Dashboard of AI Use in Interventional Clinical Trials Registered on ClinicalTrials.gov
 
-A weekly-updated dashboard of interventional clinical trials on ClinicalTrials.gov that use artificial intelligence (AI). It extends the 1,212 expert-annotated trials of Bozkurt et al. (JAMA Network Open, 2026) with trials first posted after that study's search date (December 17, 2025), which are annotated by a large language model (Claude Haiku 5.5) using the same annotation guideline.
+A weekly-updated dashboard of interventional clinical trials on ClinicalTrials.gov that use artificial intelligence (AI). AI use in each trial is annotated by a large language model (Claude Haiku 5.5) with a codebook based on the annotation guideline of Bozkurt et al. (JAMA Network Open, 2026), and validated against that study's 1,212 expert-annotated trials.
 
 **Dashboard:** [https://ai-trials-dashboard.streamlit.app](https://ai-trials-dashboard.streamlit.app)
 
 ## How it works
 
-Every Monday, `pipeline.ipynb` searches ClinicalTrials.gov with the original study's search terms and eligibility criteria. Trials from the original study keep the reviewers' annotations; newly posted trials are annotated once by the model with `codebook_v2.md`. The updated data is committed to `data/` and shown on the dashboard.
+Every Monday, `pipeline.ipynb` searches ClinicalTrials.gov with the original study's search terms and eligibility criteria. New trials, and trials whose registry text has changed, are annotated by the model with `codebook_v2.md`. The updated data is committed to `data/` and shown on the dashboard.
 
 ## Repository contents
 
@@ -16,7 +16,7 @@ Every Monday, `pipeline.ipynb` searches ClinicalTrials.gov with the original stu
 | `codebook_v2.md` | Annotation codebook used by the model |
 | `streamlit_app.py` | Dashboard |
 | `.github/workflows/weekly_update.yml` | Weekly schedule |
-| `data/gold_labels.csv` | Reviewer annotations of the 1,212 original trials |
+| `data/gold_labels.csv` | Expert annotations of the 1,212 original trials, used for validation |
 | `data/llm_labels.jsonl` | Model annotations |
 | `data/dashboard_trials.csv` | Table shown on the dashboard |
 | `data/run_log.csv` | One line per weekly run |
