@@ -16,7 +16,7 @@ Every Monday, `pipeline.ipynb` searches ClinicalTrials.gov with the original stu
 | `codebook/codebook_v3.md` | Annotation codebook used by the model |
 | `streamlit_app.py` | Dashboard |
 | `.github/workflows/weekly_update.yml` | Weekly schedule |
-| `data/llm_labels.jsonl` | Model annotations (earlier pilot annotations are kept in the file and not used) |
+| `data/llm_labels.jsonl` | Model annotations |
 | `data/dashboard_trials.csv` | Table shown on the dashboard |
 | `data/run_log.csv` | One line per weekly run |
 
